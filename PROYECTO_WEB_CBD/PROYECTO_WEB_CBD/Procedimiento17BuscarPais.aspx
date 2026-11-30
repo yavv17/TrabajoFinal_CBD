@@ -18,8 +18,12 @@
             <br />
             <asp:Button ID="Button1" runat="server" Text="Buscar" />
             <br />
-            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_pais" DataSourceID="OrigenDatosGridViewProcedimiento17">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
+                <Columns>
+                    <asp:BoundField DataField="id_pais" HeaderText="id_pais" InsertVisible="False" ReadOnly="True" SortExpression="id_pais" />
+                    <asp:BoundField DataField="nom_pais" HeaderText="nom_pais" SortExpression="nom_pais" />
+                </Columns>
                 <FooterStyle BackColor="#CCCCCC" />
                 <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
                 <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -29,6 +33,14 @@
                 <SortedDescendingCellStyle BackColor="#CAC9C9" />
                 <SortedDescendingHeaderStyle BackColor="#383838" />
             </asp:GridView>
+            <asp:SqlDataSource ID="OrigenDatosGridViewProcedimiento17" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" InsertCommand="BuscarPais" InsertCommandType="StoredProcedure" SelectCommand="BuscarPais" SelectCommandType="StoredProcedure">
+                <InsertParameters>
+                    <asp:Parameter Name="id_pais" Type="Int32" />
+                </InsertParameters>
+                <SelectParameters>
+                    <asp:ControlParameter ControlID="TextBox1" Name="id_pais" PropertyName="Text" Type="Int32" />
+                </SelectParameters>
+            </asp:SqlDataSource>
             <br />
             <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/PaginaPrincipal.aspx">Regresar inicio</asp:HyperLink>
             <br />

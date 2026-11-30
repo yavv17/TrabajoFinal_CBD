@@ -78,6 +78,15 @@ namespace PROYECTO_WEB_CBD
         protected global::System.Web.UI.WebControls.GridView GridView1;
 
         /// <summary>
+        /// Control OrigenDatoGridViewProcedimiento4.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.SqlDataSource OrigenDatoGridViewProcedimiento4;
+
+        /// <summary>
         /// Control HyperLink2.
         /// </summary>
         /// <remarks>

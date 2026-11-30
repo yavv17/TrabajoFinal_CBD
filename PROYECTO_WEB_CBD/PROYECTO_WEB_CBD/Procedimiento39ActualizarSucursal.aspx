@@ -20,14 +20,21 @@
             Nombre:<asp:TextBox ID="TextBox2" runat="server"></asp:TextBox>
             <br />
             <br />
-            Ciudad:<asp:TextBox ID="TextBox3" runat="server"></asp:TextBox>
+            Ciudad:<asp:DropDownList ID="DropDownList1" runat="server" DataSourceID="OrigenDropDown39" DataTextField="nom_ciudad" DataValueField="id_ciudad">
+            </asp:DropDownList>
+            <asp:SqlDataSource ID="OrigenDropDown39" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT [id_ciudad], [nom_ciudad] FROM [Ciudad]"></asp:SqlDataSource>
             <br />
             <br />
-            <asp:Button ID="Button1" runat="server" Text="Actualizar" />
+            <asp:Button ID="Button1" runat="server" Text="Actualizar" OnClick="Button1_Click" />
             <br />
             <br />
-            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_sucursal" DataSourceID="OrigenDatosGridViewProcedimiento39">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
+                <Columns>
+                    <asp:BoundField DataField="id_sucursal" HeaderText="id_sucursal" InsertVisible="False" ReadOnly="True" SortExpression="id_sucursal" />
+                    <asp:BoundField DataField="nom_sucursal" HeaderText="nom_sucursal" SortExpression="nom_sucursal" />
+                    <asp:BoundField DataField="id_ciudad" HeaderText="id_ciudad" SortExpression="id_ciudad" />
+                </Columns>
                 <FooterStyle BackColor="#CCCCCC" />
                 <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
                 <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -37,6 +44,7 @@
                 <SortedDescendingCellStyle BackColor="#CAC9C9" />
                 <SortedDescendingHeaderStyle BackColor="#383838" />
             </asp:GridView>
+            <asp:SqlDataSource ID="OrigenDatosGridViewProcedimiento39" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT [id_sucursal], [nom_sucursal], [id_ciudad] FROM [Sucursal]"></asp:SqlDataSource>
             <br />
             <br />
             <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/PaginaPrincipal.aspx">Regresar inicio</asp:HyperLink>

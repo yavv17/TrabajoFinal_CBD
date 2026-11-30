@@ -1,5 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Configuration;
+using System.Data;
+using System.Data.SqlClient;
 using System.Linq;
 using System.Web;
 using System.Web.UI;
@@ -12,6 +15,45 @@ namespace PROYECTO_WEB_CBD
         protected void Page_Load(object sender, EventArgs e)
         {
 
+        }
+
+        protected void Button1_Click(object sender, EventArgs e)
+        {
+            string nombre = TextBox2.Text.Trim();
+            if (string.IsNullOrEmpty(nombre))
+            {
+                return;
+            }
+
+            string connStr = ConfigurationManager.ConnectionStrings["ConexionTechIADB"].ConnectionString;
+
+            using (SqlConnection conn = new SqlConnection(connStr))
+            using (SqlCommand cmd = new SqlCommand("dbo.AgregarGiro", conn))
+            {
+                cmd.CommandType = CommandType.StoredProcedure;
+
+                if (string.IsNullOrWhiteSpace(TextBox1.Text))
+                {
+                    cmd.Parameters.Add("@id_giro", SqlDbType.Int).Value = DBNull.Value;
+                }
+                else if (int.TryParse(TextBox1.Text.Trim(), out int idGiro))
+                {
+                    cmd.Parameters.Add("@id_giro", SqlDbType.Int).Value = idGiro;
+                }
+                else
+                {
+                    return;
+                }
+
+                cmd.Parameters.Add("@nom_giro", SqlDbType.VarChar, 40).Value = nombre;
+
+                conn.Open();
+                cmd.ExecuteNonQuery();
+            }
+
+            TextBox1.Text = string.Empty;
+            TextBox2.Text = string.Empty;
+            GridView1.DataBind();
         }
     }
 }

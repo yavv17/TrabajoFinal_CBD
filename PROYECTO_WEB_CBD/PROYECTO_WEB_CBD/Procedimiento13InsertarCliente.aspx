@@ -23,18 +23,26 @@
             Telefono:
             <asp:TextBox ID="TextBox4" runat="server"></asp:TextBox>
             <br />
-            ID Empresa:<asp:DropDownList ID="DropDownList1" runat="server" DataSourceID="OrigenDatosDropDownListProcedimiento13" DataTextField="nom_empresa" DataValueField="id_empresa">
+            ID Empresa:<asp:DropDownList ID="DropDownList1" runat="server" DataSourceID="OrigenDatosDropDownListProcedimiento13" DataTextField="id_empresa" DataValueField="id_empresa">
             </asp:DropDownList>
-            <asp:SqlDataSource ID="OrigenDatosDropDownListProcedimiento13" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT [id_empresa], [nom_empresa] FROM [Empresa]"></asp:SqlDataSource>
+            <asp:SqlDataSource ID="OrigenDatosDropDownListProcedimiento13" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT [id_empresa] FROM [Empresa]"></asp:SqlDataSource>
             <br />
-            ID Ciudad:<asp:DropDownList ID="DropDownList2" runat="server" DataSourceID="OrigenDatosDropDownListProcedimiento131" DataTextField="nom_ciudad" DataValueField="id_ciudad">
+            ID Ciudad:<asp:DropDownList ID="DropDownList2" runat="server" DataSourceID="OrigenDatosDropDownListProcedimiento131" DataTextField="id_ciudad" DataValueField="id_ciudad">
             </asp:DropDownList>
-            <asp:SqlDataSource ID="OrigenDatosDropDownListProcedimiento131" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT [id_ciudad], [nom_ciudad] FROM [Ciudad]"></asp:SqlDataSource>
+            <asp:SqlDataSource ID="OrigenDatosDropDownListProcedimiento131" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT [id_ciudad] FROM [Ciudad]"></asp:SqlDataSource>
             <br />
-            <asp:Button ID="Button1" runat="server" Text="Insertar" />
+            <asp:Button ID="Button1" runat="server" Text="Insertar" OnClick="Button1_Click" />
             <br />
-            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_cliente" DataSourceID="OrigenDatosGridViewProcedimiento13">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
+                <Columns>
+                    <asp:BoundField DataField="id_cliente" HeaderText="id_cliente" InsertVisible="False" ReadOnly="True" SortExpression="id_cliente" />
+                    <asp:BoundField DataField="nom_cliente" HeaderText="nom_cliente" SortExpression="nom_cliente" />
+                    <asp:BoundField DataField="correo_cliente" HeaderText="correo_cliente" SortExpression="correo_cliente" />
+                    <asp:BoundField DataField="tel_cliente" HeaderText="tel_cliente" SortExpression="tel_cliente" />
+                    <asp:BoundField DataField="id_empresa" HeaderText="id_empresa" SortExpression="id_empresa" />
+                    <asp:BoundField DataField="id_ciudad" HeaderText="id_ciudad" SortExpression="id_ciudad" />
+                </Columns>
                 <FooterStyle BackColor="#CCCCCC" />
                 <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
                 <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -44,6 +52,8 @@
                 <SortedDescendingCellStyle BackColor="#CAC9C9" />
                 <SortedDescendingHeaderStyle BackColor="#383838" />
             </asp:GridView>
+            <asp:SqlDataSource ID="OrigenDatosGridViewProcedimiento13" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT [id_cliente], [nom_cliente], [correo_cliente], [tel_cliente], [id_empresa], [id_ciudad] FROM [Cliente]">
+            </asp:SqlDataSource>
             <br />
             <br />
             <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/PaginaPrincipal.aspx">Regresar inicio</asp:HyperLink>
