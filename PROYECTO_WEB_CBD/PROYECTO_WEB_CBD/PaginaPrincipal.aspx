@@ -23,6 +23,8 @@
             <asp:HyperLink ID="HyperLink3" runat="server" NavigateUrl="~/PaginaProcedimientos.aspx">Procedimientos Almacenados</asp:HyperLink>
             <br />
             <br />
+            <asp:HyperLink ID="HyperLink4" runat="server" NavigateUrl="~/PaginaGrafica.aspx">Grafica</asp:HyperLink>
+            <br />
         </div>
     </form>
 </body>

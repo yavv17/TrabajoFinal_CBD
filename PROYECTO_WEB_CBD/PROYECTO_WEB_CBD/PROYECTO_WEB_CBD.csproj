@@ -46,6 +46,7 @@
       <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.4.1.0\lib\net472\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DataVisualization" />
     <Reference Include="System.Web.DynamicData" />
     <Reference Include="System.Web.Entity" />
     <Reference Include="System.Web.ApplicationServices" />
@@ -117,6 +118,7 @@
     <Content Include="estilos.css" />
     <Content Include="PaginaConsultasSencillas.aspx" />
     <Content Include="PaginaConsultasMultitabla.aspx" />
+    <Content Include="PaginaGrafica.aspx" />
     <Content Include="PaginaPrincipal.aspx" />
     <Content Include="PaginaProcedimientos.aspx" />
     <Content Include="Procedimiento10InsertarEmpresa.aspx" />
@@ -533,6 +535,13 @@
     </Compile>
     <Compile Include="PaginaConsultasMultitabla.aspx.designer.cs">
       <DependentUpon>PaginaConsultasMultitabla.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PaginaGrafica.aspx.cs">
+      <DependentUpon>PaginaGrafica.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PaginaGrafica.aspx.designer.cs">
+      <DependentUpon>PaginaGrafica.aspx</DependentUpon>
     </Compile>
     <Compile Include="PaginaPrincipal.aspx.cs">
       <DependentUpon>PaginaPrincipal.aspx</DependentUpon>
