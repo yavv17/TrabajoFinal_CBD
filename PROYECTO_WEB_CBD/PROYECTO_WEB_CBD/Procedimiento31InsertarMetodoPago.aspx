@@ -6,7 +6,7 @@
 <head runat="server">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title>Insertar Método de Pago</title>
-</head>
+<link href="estilos.css" rel="stylesheet" /> </head>
 <body>
     <form id="form1" runat="server">
         <div>

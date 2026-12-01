@@ -6,7 +6,7 @@
 <head runat="server">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
-</head>
+<link href="estilos.css" rel="stylesheet" /> </head>
 <body>
     Consulta Sencilla 13<br />
             <br />

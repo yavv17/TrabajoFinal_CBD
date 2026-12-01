@@ -114,6 +114,7 @@
     <Content Include="ConsultaSencilla7.aspx" />
     <Content Include="ConsultaSencilla8.aspx" />
     <Content Include="ConsultaSencilla9.aspx" />
+    <Content Include="estilos.css" />
     <Content Include="PaginaConsultasSencillas.aspx" />
     <Content Include="PaginaConsultasMultitabla.aspx" />
     <Content Include="PaginaPrincipal.aspx" />
