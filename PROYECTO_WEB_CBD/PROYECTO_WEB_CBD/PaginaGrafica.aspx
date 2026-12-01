@@ -8,7 +8,7 @@
 <head runat="server">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <link href="estilos.css" rel="stylesheet" />
-    <title>Gráfica de Ventas - TechIA</title>
+    <title></title>
 </head>
 <body>
     <form id="form1" runat="server">
