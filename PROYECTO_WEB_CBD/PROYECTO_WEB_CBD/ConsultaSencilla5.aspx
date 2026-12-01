@@ -10,11 +10,11 @@
 <body>
             Consulta Sencilla 5<br />
             <br />
-            {Productos con precios entre $2000 y $5000}<br />
+            Productos con precios entre $2000 y $5000<br />
             <br />
-            {SELECT nom_producto, precio_unitario<p>
+            SELECT nom_producto, precio_unitario<p>
                 FROM Producto</p>
-            WHERE precio_unitario BETWEEN 2000 AND 5000;}<br />
+            WHERE precio_unitario BETWEEN 2000 AND 5000;<br />
             <br />
             <br />
             <form id="form1" runat="server">

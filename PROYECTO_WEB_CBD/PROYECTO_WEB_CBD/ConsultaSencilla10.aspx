@@ -10,11 +10,10 @@
 <body>
             Consulta Sencilla 10<br />
             <br />
-            {Precio promedio de los productos}<br />
+            Precio promedio de los productos<br />
             <br />
-            {SELECT AVG(precio_unitario) AS precio_promedio<p>
+            SELECT AVG(precio_unitario) AS precio_promedio<p>
                 FROM Productos</p>
-            }<br />
             <br />
     <form id="form1" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosConsultaSencilla10">

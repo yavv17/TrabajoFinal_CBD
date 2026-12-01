@@ -10,13 +10,13 @@
 <body>
             Consulta Sencilla 14<br />
             <br />
-            {Clientes cuya segunda letra de su nombre sea &#39;a&#39;}<br />
+            Clientes cuya segunda letra de su nombre sea &#39;a&#39;<br />
             <br />
-            {SELECT nom_cliente<p>
+            SELECT nom_cliente<p>
                 FROM Cliente</p>
             <p>
                 WHERE nom_cliente LIKE &#39;_a%&#39;</p>
-            ORDER BY nom_cliente ASC}<br />
+            ORDER BY nom_cliente ASC<br />
     <form id="form1" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosConsultaSencilla14">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

@@ -11,11 +11,11 @@
     <form id="form1" runat="server">
             Consulta Sencilla 4<br />
             <br />
-            {Productos que cuestan mas de $5,000}<br />
+            Productos que cuestan mas de $5,000<br />
             <br />
-            {SELECT nom_producto, precio_unitario<br />
+            SELECT nom_producto, precio_unitario<br />
             FROM Prodcuto<br />
-            WHERE precio_unitario &gt; 5000}<br />
+            WHERE precio_unitario &gt; 5000<br />
             <br />
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosConsultaSencilla4">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

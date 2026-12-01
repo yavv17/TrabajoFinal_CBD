@@ -10,11 +10,11 @@
 <body>
             Consulta Sencilla 6<br />
             <br />
-            {Productos cuyos nombre contiene la palabara &quot;AI&quot;}<br />
+            Productos cuyos nombre contiene la palabra &quot;AI&quot;<br />
             <br />
-            {SELECT nom_producto FROM Producto<p>
+            SELECT nom_producto FROM Producto<p>
                 WHERE nom_producto LIKE &#39;%AI%&#39;;</p>
-            }<br />
+            <br />
             <br />
             <form id="form1" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosConsultaSencilla6">
