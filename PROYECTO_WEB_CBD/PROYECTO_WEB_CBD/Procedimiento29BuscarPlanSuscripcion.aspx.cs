@@ -13,5 +13,10 @@ namespace PROYECTO_WEB_CBD
         {
 
         }
+
+        protected void Button1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

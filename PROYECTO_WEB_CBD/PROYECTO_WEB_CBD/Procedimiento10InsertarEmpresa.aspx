@@ -24,11 +24,16 @@
             </asp:DropDownList>
             <asp:SqlDataSource ID="OrigenDatosDropDownListProcedimiento10" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT [id_giro], [nom_giro] FROM [Giro]"></asp:SqlDataSource>
             <br />
-            <asp:Button ID="Button1" runat="server" Text="Insertar" />
+            <asp:Button ID="Button1" runat="server" Text="Insertar" OnClick="Button1_Click" />
             <br />
             <br />
-            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_empresa" DataSourceID="OrigenDatosGridViewProcedimiento10">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
+                <Columns>
+                    <asp:BoundField DataField="id_empresa" HeaderText="id_empresa" InsertVisible="False" ReadOnly="True" SortExpression="id_empresa" />
+                    <asp:BoundField DataField="nom_empresa" HeaderText="nom_empresa" SortExpression="nom_empresa" />
+                    <asp:BoundField DataField="id_giro" HeaderText="id_giro" SortExpression="id_giro" />
+                </Columns>
                 <FooterStyle BackColor="#CCCCCC" />
                 <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
                 <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -38,6 +43,13 @@
                 <SortedDescendingCellStyle BackColor="#CAC9C9" />
                 <SortedDescendingHeaderStyle BackColor="#383838" />
             </asp:GridView>
+            <asp:SqlDataSource ID="OrigenDatosGridViewProcedimiento10" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" InsertCommand="AgregarEmpresa" InsertCommandType="StoredProcedure" SelectCommand="SELECT [id_empresa], [nom_empresa], [id_giro] FROM [Empresa]">
+                <InsertParameters>
+                    <asp:Parameter Name="id_empresa" Type="Int32" />
+                    <asp:Parameter Name="nom_empresa" Type="String" />
+                    <asp:Parameter Name="id_giro" Type="Int32" />
+                </InsertParameters>
+            </asp:SqlDataSource>
             <br />
             <br />
             <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/PaginaPrincipal.aspx">Regresar inicio</asp:HyperLink>

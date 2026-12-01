@@ -20,8 +20,17 @@
             <asp:Button ID="Button1" runat="server" Text="Buscar" />
             <br />
             <br />
-            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_detalle" DataSourceID="OrigenDatosGridViewProcedimiento47">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
+                <Columns>
+                    <asp:BoundField DataField="id_detalle" HeaderText="id_detalle" InsertVisible="False" ReadOnly="True" SortExpression="id_detalle" />
+                    <asp:BoundField DataField="id_venta" HeaderText="id_venta" SortExpression="id_venta" />
+                    <asp:BoundField DataField="id_producto" HeaderText="id_producto" SortExpression="id_producto" />
+                    <asp:BoundField DataField="cantidad" HeaderText="cantidad" SortExpression="cantidad" />
+                    <asp:BoundField DataField="nom_producto" HeaderText="nom_producto" SortExpression="nom_producto" />
+                    <asp:BoundField DataField="precio_unitario" HeaderText="precio_unitario" SortExpression="precio_unitario" />
+                    <asp:BoundField DataField="importe" HeaderText="importe" ReadOnly="True" SortExpression="importe" />
+                </Columns>
                 <FooterStyle BackColor="#CCCCCC" />
                 <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
                 <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -31,6 +40,14 @@
                 <SortedDescendingCellStyle BackColor="#CAC9C9" />
                 <SortedDescendingHeaderStyle BackColor="#383838" />
             </asp:GridView>
+            <asp:SqlDataSource ID="OrigenDatosGridViewProcedimiento47" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" InsertCommand="BuscarDetalleVenta" InsertCommandType="StoredProcedure" SelectCommand="BuscarDetalleVenta" SelectCommandType="StoredProcedure">
+                <InsertParameters>
+                    <asp:Parameter Name="id_detalle" Type="Int32" />
+                </InsertParameters>
+                <SelectParameters>
+                    <asp:ControlParameter ControlID="TextBox1" Name="id_detalle" PropertyName="Text" Type="Int32" />
+                </SelectParameters>
+            </asp:SqlDataSource>
             <br />
             <br />
             <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/PaginaPrincipal.aspx">Regresa inicio</asp:HyperLink>

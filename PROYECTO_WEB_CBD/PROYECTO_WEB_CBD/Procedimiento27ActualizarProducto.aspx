@@ -23,16 +23,27 @@
             Precio:<asp:TextBox ID="TextBox3" runat="server"></asp:TextBox>
             <br />
             <br />
-            Categoria:<asp:TextBox ID="TextBox4" runat="server"></asp:TextBox>
+            Categoria:<asp:DropDownList ID="DropDownList1" runat="server" DataSourceID="OrigenDatosDropDown27" DataTextField="nom_categoria" DataValueField="id_categoria">
+            </asp:DropDownList>
+            <asp:SqlDataSource ID="OrigenDatosDropDown27" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT [id_categoria], [nom_categoria] FROM [Categoria]"></asp:SqlDataSource>
             <br />
             <br />
-            Proveedor:<asp:TextBox ID="TextBox5" runat="server"></asp:TextBox>
+            Proveedor:<asp:DropDownList ID="DropDownList2" runat="server" DataSourceID="OrigenDatosDropDown271" DataTextField="nom_proveedor" DataValueField="id_proveedor">
+            </asp:DropDownList>
+            <asp:SqlDataSource ID="OrigenDatosDropDown271" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT [id_proveedor], [nom_proveedor] FROM [Proveedor]"></asp:SqlDataSource>
             <br />
             <br />
-            <asp:Button ID="Button1" runat="server" Text="Actualizar" />
+            <asp:Button ID="Button1" runat="server" Text="Actualizar" OnClick="Button1_Click" />
             <br />
-            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_producto" DataSourceID="OrigenDatosGridViewProcedimiento27">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
+                <Columns>
+                    <asp:BoundField DataField="id_producto" HeaderText="id_producto" InsertVisible="False" ReadOnly="True" SortExpression="id_producto" />
+                    <asp:BoundField DataField="nom_producto" HeaderText="nom_producto" SortExpression="nom_producto" />
+                    <asp:BoundField DataField="precio_unitario" HeaderText="precio_unitario" SortExpression="precio_unitario" />
+                    <asp:BoundField DataField="id_categoria" HeaderText="id_categoria" SortExpression="id_categoria" />
+                    <asp:BoundField DataField="id_proveedor" HeaderText="id_proveedor" SortExpression="id_proveedor" />
+                </Columns>
                 <FooterStyle BackColor="#CCCCCC" />
                 <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
                 <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -42,6 +53,7 @@
                 <SortedDescendingCellStyle BackColor="#CAC9C9" />
                 <SortedDescendingHeaderStyle BackColor="#383838" />
             </asp:GridView>
+            <asp:SqlDataSource ID="OrigenDatosGridViewProcedimiento27" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT [id_producto], [nom_producto], [precio_unitario], [id_categoria], [id_proveedor] FROM [Producto]"></asp:SqlDataSource>
             <br />
             <br />
             <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/PaginaPrincipal.aspx">Regresar inicio</asp:HyperLink>

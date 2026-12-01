@@ -17,11 +17,16 @@
             ID:<asp:TextBox ID="TextBox1" runat="server"></asp:TextBox>
             <br />
             <br />
-            <asp:Button ID="Button1" runat="server" Text="Buscar" />
+            <asp:Button ID="Button1" runat="server" Text="Buscar" OnClick="Button1_Click" />
             <br />
             <br />
-            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+            <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_plan" DataSourceID="OrigenDatosgridViewProcedimiento29">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
+                <Columns>
+                    <asp:BoundField DataField="id_plan" HeaderText="id_plan" InsertVisible="False" ReadOnly="True" SortExpression="id_plan" />
+                    <asp:BoundField DataField="nom_plan" HeaderText="nom_plan" SortExpression="nom_plan" />
+                    <asp:BoundField DataField="duracion_meses" HeaderText="duracion_meses" SortExpression="duracion_meses" />
+                </Columns>
                 <FooterStyle BackColor="#CCCCCC" />
                 <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
                 <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -31,6 +36,14 @@
                 <SortedDescendingCellStyle BackColor="#CAC9C9" />
                 <SortedDescendingHeaderStyle BackColor="#383838" />
             </asp:GridView>
+            <asp:SqlDataSource ID="OrigenDatosgridViewProcedimiento29" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" InsertCommand="BuscarPlanSuscripcion" InsertCommandType="StoredProcedure" SelectCommand="BuscarPlanSuscripcion" SelectCommandType="StoredProcedure">
+                <InsertParameters>
+                    <asp:Parameter Name="id_plan" Type="Int32" />
+                </InsertParameters>
+                <SelectParameters>
+                    <asp:ControlParameter ControlID="TextBox1" Name="id_plan" PropertyName="Text" Type="Int32" />
+                </SelectParameters>
+            </asp:SqlDataSource>
             <br />
             <br />
             <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/PaginaPrincipal.aspx">Regresar inicio</asp:HyperLink>
