@@ -6,20 +6,8 @@
 <head runat="server">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
-    <style type="text/css">
+<link href="estilos.css" rel="stylesheet" /> </head>
 
- p.MsoNormal
-	{margin-top:0cm;
-	margin-right:0cm;
-	margin-bottom:6.0pt;
-	margin-left:0cm;
-	text-align:justify;
-	line-height:115%;
-	font-size:11.0pt;
-	font-family:"Arial",sans-serif;
-	}
-    </style>
-</head>
 <body>
     Consulta Sencilla 161<p align="left" class="MsoNormal" style="margin-top:10.0pt;margin-right:0cm;
 margin-bottom:3.0pt;margin-left:0cm;text-align:left;page-break-after:avoid">

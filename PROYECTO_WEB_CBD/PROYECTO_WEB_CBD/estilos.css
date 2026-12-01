@@ -1,0 +1,530 @@
+﻿/* =====================================================
+   TOKENS
+   Paleta y tipografía originales, más una escala de
+   espaciado en múltiplos de 8 px.
+   ===================================================== */
+:root {
+    /* Paleta (sin cambios) */
+    --morado-900: #2e1065;
+    --morado-700: #5b21b6;
+    --morado-600: #7c3aed;
+    --morado-500: #8b5cf6;
+    --morado-100: #ede9fe;
+    --morado-50: #f5f3ff;
+    --gris-texto: #3b3555;
+    --gris-suave: #6b6486;
+    /* Escala de espaciado: múltiplos de 8 px */
+    --s1: 8px;
+    --s2: 16px;
+    --s3: 24px;
+    --s4: 32px;
+    --s5: 40px;
+    --s6: 48px;
+    --s8: 64px;
+    /* Radios con jerarquía: no todo mide lo mismo */
+    --radio-xs: 2px; /* etiquetas */
+    --radio-s: 4px; /* controles: enlaces, campos, botones */
+    --radio-m: 8px; /* contenedores: tarjetas, encabezado */
+    /* Línea fina y movimiento */
+    --linea: 1px solid var(--morado-100);
+    --ease: cubic-bezier(0.2, 0, 0, 1);
+    --t: 200ms;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* =====================================================
+   BASE (páginas normales: hoja blanca centrada)
+   ===================================================== */
+html {
+    min-height: 100%;
+    /* Franja superior sólida de 160 px; el resto, tono suave */
+    background: linear-gradient( 180deg, var(--morado-900) 0, var(--morado-900) 160px, var(--morado-50) 160px );
+}
+
+    /* La página de procedimientos tiene su propio encabezado */
+    html:has(body.procedimientos) {
+        background: var(--morado-50);
+    }
+
+body {
+    max-width: 760px;
+    margin: var(--s6) auto;
+    padding: var(--s5);
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--gris-texto);
+    background: #ffffff;
+    border: var(--linea);
+    border-radius: var(--radio-m);
+}
+
+    /* Página de procedimientos: sin hoja, ancho de rejilla completo */
+    body.procedimientos {
+        max-width: 1184px;
+        margin: var(--s5) auto;
+        padding: 0 var(--s3) var(--s6);
+        background: transparent;
+        border: 0;
+        border-radius: 0;
+    }
+
+/* =====================================================
+   TIPOGRAFÍA
+   ===================================================== */
+h1, h2, h3 {
+    margin: 0 0 var(--s2);
+    color: var(--morado-900);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+}
+
+h1 {
+    font-size: 2.25rem;
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.125rem;
+}
+
+p {
+    margin: 0 0 var(--s2);
+}
+
+label {
+    font-weight: 600;
+}
+
+/* =====================================================
+   FOCO VISIBLE (teclado)
+   ===================================================== */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--morado-600);
+    outline-offset: 2px;
+}
+
+/* =====================================================
+   ENLACES (estilo general)
+   ===================================================== */
+a {
+    display: inline-block;
+    margin: var(--s1) var(--s1) var(--s1) 0;
+    padding: var(--s1) var(--s2);
+    border: 1px solid var(--morado-100);
+    border-radius: var(--radio-s);
+    background: var(--morado-50);
+    color: var(--morado-700);
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color var(--t) var(--ease), color var(--t) var(--ease), border-color var(--t) var(--ease);
+}
+
+    a:hover {
+        background: var(--morado-700);
+        border-color: var(--morado-700);
+        color: #ffffff;
+    }
+
+/* =====================================================
+   CAMPOS DE FORMULARIO
+   ===================================================== */
+input[type="text"],
+input[type="number"],
+input[type="password"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+    min-width: 240px;
+    margin: 4px 0 var(--s2);
+    padding: 10px 12px;
+    border: 1px solid #cbc3e3;
+    border-radius: var(--radio-s);
+    background: #ffffff;
+    color: var(--gris-texto);
+    font-family: inherit;
+    font-size: 0.9375rem;
+    transition: border-color var(--t) var(--ease);
+}
+
+    input[type="text"]:focus,
+    input[type="number"]:focus,
+    input[type="password"]:focus,
+    input[type="email"]:focus,
+    input[type="date"]:focus,
+    select:focus,
+    textarea:focus {
+        border-color: var(--morado-600);
+    }
+
+/* =====================================================
+   BOTONES (planos, sin sombra ni elevación)
+   ===================================================== */
+input[type="submit"],
+input[type="button"],
+button {
+    padding: 10px var(--s3);
+    border: 1px solid var(--morado-700);
+    border-radius: var(--radio-s);
+    background: var(--morado-700);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color var(--t) var(--ease), border-color var(--t) var(--ease);
+}
+
+    input[type="submit"]:hover,
+    input[type="button"]:hover,
+    button:hover {
+        background: var(--morado-900);
+        border-color: var(--morado-900);
+    }
+
+/* =====================================================
+   TABLAS (resultados de búsqueda)
+   ===================================================== */
+table {
+    width: 100%;
+    margin-top: var(--s3);
+    border: var(--linea);
+    border-collapse: collapse;
+}
+
+th {
+    padding: 12px var(--s2);
+    background: var(--morado-700);
+    color: #ffffff;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+td {
+    padding: 12px var(--s2);
+    border-bottom: var(--linea);
+}
+
+tr:nth-child(even) td {
+    background: var(--morado-50);
+}
+
+tr:hover td {
+    background: var(--morado-100);
+}
+
+/* =====================================================
+   MENSAJES
+   ===================================================== */
+.mensaje-ok,
+.mensaje-error {
+    padding: 12px var(--s2);
+    border-radius: var(--radio-s);
+}
+
+.mensaje-ok {
+    background: #ecfdf5;
+    border-left: 4px solid #10b981;
+    color: #065f46;
+}
+
+.mensaje-error {
+    background: #fef2f2;
+    border-left: 4px solid #ef4444;
+    color: #991b1b;
+}
+
+/* =====================================================
+   PÁGINA DE PROCEDIMIENTOS
+   ===================================================== */
+
+/* --- Encabezado: bloque sólido, alineado a la izquierda --- */
+.encabezado {
+    padding: var(--s8) var(--s5) var(--s6);
+    border-bottom: 4px solid var(--morado-500);
+    border-radius: var(--radio-m);
+    background: var(--morado-900);
+    text-align: left;
+}
+
+    .encabezado h1 {
+        margin: 0 0 var(--s2);
+        color: #ffffff;
+        font-size: clamp(2rem, 4.5vw, 3rem);
+        letter-spacing: -0.02em;
+    }
+
+    .encabezado p {
+        max-width: 56ch;
+        margin: 0;
+        color: var(--morado-100);
+        font-size: 1.125rem;
+        line-height: 1.6;
+    }
+
+/* --- Leyenda: una línea de texto, no pastillas --- */
+.leyenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s1) var(--s4);
+    margin: var(--s3) 0 var(--s4);
+    padding-bottom: var(--s3);
+    border-bottom: var(--linea);
+    color: var(--gris-suave);
+    font-size: 0.875rem;
+}
+
+    .leyenda > span {
+        display: inline-flex;
+        align-items: center;
+    }
+
+/* --- Etiquetas de acción (colores originales) --- */
+.tag {
+    display: inline-block;
+    margin-right: var(--s1);
+    padding: 2px var(--s1);
+    border-radius: var(--radio-xs);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1.5;
+}
+
+.tag-insertar {
+    background: #ddd6fe;
+    color: #4c1d95;
+}
+
+.tag-buscar {
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+.tag-actualizar {
+    background: #fae8ff;
+    color: #86198f;
+}
+
+/* --- Rejilla: 24 px de separación, columnas iguales --- */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(296px, 1fr));
+    gap: var(--s3);
+}
+
+/* --- Tarjeta: borde fino; en hover se dibuja una línea de acento
+       arriba y el fondo cambia de tono. Sin elevación ni sombra. --- */
+.tarjeta {
+    position: relative;
+    overflow: hidden;
+    padding: var(--s3);
+    border: var(--linea);
+    border-radius: var(--radio-m);
+    background: #ffffff;
+    transition: background-color var(--t) var(--ease), border-color var(--t) var(--ease);
+}
+
+    .tarjeta::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: var(--morado-600);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform var(--t) var(--ease);
+    }
+
+    .tarjeta:hover,
+    .tarjeta:focus-within {
+        border-color: var(--morado-500);
+        background: var(--morado-50);
+    }
+
+        .tarjeta:hover::before,
+        .tarjeta:focus-within::before {
+            transform: scaleX(1);
+        }
+
+/* --- Título de tarjeta --- */
+.tarjeta-titulo {
+    display: flex;
+    align-items: center;
+    gap: var(--s2);
+    margin: 0 0 var(--s2);
+    padding-bottom: var(--s2);
+    border-bottom: var(--linea);
+    color: var(--morado-900);
+    font-size: 1.25rem;
+    line-height: 1.2;
+}
+
+.numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: var(--s4);
+    height: var(--s4);
+    border: 1px solid var(--morado-600);
+    border-radius: var(--radio-xs);
+    background: transparent;
+    color: var(--morado-700);
+    font-size: 0.875rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    transition: background-color var(--t) var(--ease), color var(--t) var(--ease);
+}
+
+.tarjeta:hover .numero,
+.tarjeta:focus-within .numero {
+    background: var(--morado-600);
+    color: #ffffff;
+}
+
+/* --- Lista de acciones: filas separadas por línea fina --- */
+.acciones {
+    display: flex;
+    flex-direction: column;
+}
+
+.accion {
+    display: flex;
+    align-items: center;
+    gap: var(--s1);
+    margin: 0;
+    padding: 12px var(--s1);
+    border: 0;
+    border-bottom: var(--linea);
+    border-radius: 0;
+    background: transparent;
+    color: var(--morado-700);
+    font-size: 0.9375rem;
+    font-weight: 500;
+}
+
+    .accion:last-child {
+        border-bottom: 0;
+    }
+
+    /* Chevron dibujado con bordes: se desplaza en hover/foco */
+    .accion::after {
+        content: "";
+        flex: none;
+        width: 8px;
+        height: 8px;
+        margin-left: auto;
+        border-top: 2px solid var(--morado-500);
+        border-right: 2px solid var(--morado-500);
+        opacity: 0.55;
+        transform: translateX(0) rotate(45deg);
+        transition: transform var(--t) var(--ease), opacity var(--t) var(--ease);
+    }
+
+    .accion:hover,
+    .accion:focus-visible {
+        background: var(--morado-100);
+        border-bottom-color: var(--morado-100);
+        color: var(--morado-900);
+    }
+
+        .accion:hover::after,
+        .accion:focus-visible::after {
+            opacity: 1;
+            transform: translateX(4px) rotate(45deg);
+        }
+
+    .accion:focus-visible {
+        outline-offset: -2px;
+    }
+
+/* --- Pie y botón Regresar --- */
+.pie {
+    margin-top: var(--s6);
+    padding-top: var(--s3);
+    border-top: var(--linea);
+    text-align: left;
+}
+
+.regresar {
+    margin: 0;
+    padding: 12px var(--s3);
+    border: 1px solid var(--morado-700);
+    background: transparent;
+    color: var(--morado-700);
+    font-weight: 600;
+}
+
+    .regresar:hover {
+        background: var(--morado-700);
+        border-color: var(--morado-700);
+        color: #ffffff;
+    }
+
+/* =====================================================
+   RESPONSIVO
+   ===================================================== */
+@media (max-width: 600px) {
+    body {
+        margin: var(--s2);
+        padding: var(--s3) var(--s2);
+    }
+
+        body.procedimientos {
+            margin: var(--s2) auto;
+            padding: 0 var(--s1) var(--s4);
+        }
+
+    .encabezado {
+        padding: var(--s5) var(--s3) var(--s4);
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="password"],
+    input[type="email"],
+    input[type="date"],
+    select,
+    textarea {
+        min-width: 100%;
+    }
+}
+
+/* =====================================================
+   MOVIMIENTO REDUCIDO
+   La línea de acento y el cambio de tono siguen ocurriendo,
+   pero sin animación ni desplazamiento.
+   ===================================================== */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .accion:hover::after,
+    .accion:focus-visible::after {
+        transform: translateX(0) rotate(45deg);
+    }
+}

@@ -6,15 +6,9 @@
 <head runat="server">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
-    <style type="text/css">
+  
+<link href="estilos.css" rel="stylesheet" /> </head>
 
-p.Code
-	{margin:0cm;
-	font-size:8.5pt;
-	font-family:Consolas;
-	}
-    </style>
-</head>
 <body>
     <form id="form1" runat="server">
         <div>
