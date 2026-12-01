@@ -7,15 +7,20 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
 <link href="estilos.css" rel="stylesheet" /> </head>
+</head>
 <body>
     Consulta Multitabla 17<br />
     <br />
-    {Descripcion}<br />
+    Licencias vndidad de cada producto, incluyendo los no vendidos (RIGHT JOIN)<br />
     <br />
-    {Consulta }<br />
+    SELECT p.nom_producto, SUM(d.cantidad) AS licencias FROM DetalleVenta d RIGHT JOIN Producto p ON d.id_producto = p.id_producto GROUP BY p.nom_producto ORDER BY licencias DESC; <br />
     <form id="form2" runat="server">
-        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosGridViewMultitabla17">
             <AlternatingRowStyle BackColor="#CCCCCC" />
+            <Columns>
+                <asp:BoundField DataField="nom_producto" HeaderText="nom_producto" SortExpression="nom_producto" />
+                <asp:BoundField DataField="licencias" HeaderText="licencias" ReadOnly="True" SortExpression="licencias" />
+            </Columns>
             <FooterStyle BackColor="#CCCCCC" />
             <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
             <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -25,6 +30,12 @@
             <SortedDescendingCellStyle BackColor="#CAC9C9" />
             <SortedDescendingHeaderStyle BackColor="#383838" />
         </asp:GridView>
+        <asp:SqlDataSource ID="OriginalDatosGridViewMultitabla17" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT p.nom_producto, SUM(d.cantidad) AS licencias
+FROM DetalleVenta d
+RIGHT JOIN Producto p ON d.id_producto = p.id_producto
+GROUP BY p.nom_producto
+ORDER BY licencias DESC;
+"></asp:SqlDataSource>
         <div>
             <br />
             <br />

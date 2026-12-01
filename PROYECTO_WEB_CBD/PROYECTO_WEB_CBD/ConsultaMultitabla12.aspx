@@ -7,15 +7,20 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
 <link href="estilos.css" rel="stylesheet" /> </head>
+</head>
 <body>
     Consulta Multitabla 12<br />
     <br />
-    {Descripcion}<br />
+    Clientes que han comprado productos de ciberseguridad (subconsulta)<br />
     <br />
-    {Consulta }<br />
+    SELECT c.nom_cliente, e.nom_empresa FROM Cliente c INNER JOIN Empresa e ON c.id_empresa = e.id_empresa WHERE c.id_cliente IN (SELECT v.id_cliente FROM Venta v INNER JOIN DetalleVenta d ON v.id_venta = d.id_venta INNER JOIN Producto p ON d.id_producto = p.id_producto WHERE p.id_categoria = 7); <br />
     <form id="form2" runat="server">
-        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosgridViewMultitabla12">
             <AlternatingRowStyle BackColor="#CCCCCC" />
+            <Columns>
+                <asp:BoundField DataField="nom_cliente" HeaderText="nom_cliente" SortExpression="nom_cliente" />
+                <asp:BoundField DataField="nom_empresa" HeaderText="nom_empresa" SortExpression="nom_empresa" />
+            </Columns>
             <FooterStyle BackColor="#CCCCCC" />
             <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
             <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -25,6 +30,15 @@
             <SortedDescendingCellStyle BackColor="#CAC9C9" />
             <SortedDescendingHeaderStyle BackColor="#383838" />
         </asp:GridView>
+        <asp:SqlDataSource ID="OriginalDatosgridViewMultitabla12" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT c.nom_cliente, e.nom_empresa
+FROM Cliente c
+INNER JOIN Empresa e ON c.id_empresa = e.id_empresa
+WHERE c.id_cliente IN (SELECT v.id_cliente
+                       FROM Venta v
+                       INNER JOIN DetalleVenta d ON v.id_venta = d.id_venta
+                       INNER JOIN Producto p ON d.id_producto = p.id_producto
+                       WHERE p.id_categoria = 7);
+"></asp:SqlDataSource>
         <div>
             <br />
             <br />

@@ -7,15 +7,25 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
 <link href="estilos.css" rel="stylesheet" /> </head>
+</head>
 <body>
     Consulta Multitabla 5<br />
     <br />
-    {Descripcion}<br />
+    Clientes con su empresa y giro<br />
     <br />
-    {Consulta }<br />
+    SELECT c.nom_cliente, ci.nom_ciudad, es.nom_estado<br />
+    FROM Cliente c
+    <br />
+    INNER JOIN Empresa e ON c.id_empresa = e.id_empresa<br />
+    INNER JOIN Giro g ON e.id_giro&nbsp; = g.id_giro;<br />
     <form id="form1" runat="server">
-        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewMultitabla5">
             <AlternatingRowStyle BackColor="#CCCCCC" />
+            <Columns>
+                <asp:BoundField DataField="nom_cliente" HeaderText="nom_cliente" SortExpression="nom_cliente" />
+                <asp:BoundField DataField="nom_empresa" HeaderText="nom_empresa" SortExpression="nom_empresa" />
+                <asp:BoundField DataField="nom_giro" HeaderText="nom_giro" SortExpression="nom_giro" />
+            </Columns>
             <FooterStyle BackColor="#CCCCCC" />
             <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
             <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -25,6 +35,11 @@
             <SortedDescendingCellStyle BackColor="#CAC9C9" />
             <SortedDescendingHeaderStyle BackColor="#383838" />
         </asp:GridView>
+        <asp:SqlDataSource ID="OrigenDatosGridViewMultitabla5" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT c.nom_cliente, e.nom_empresa, g.nom_giro
+FROM Cliente c
+INNER JOIN Empresa e ON c.id_empresa = e.id_empresa
+INNER JOIN Giro g ON e.id_giro = g.id_giro;
+"></asp:SqlDataSource>
         <div>
             <br />
             <br />

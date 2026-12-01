@@ -7,15 +7,20 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
 <link href="estilos.css" rel="stylesheet" /> </head>
+</head>
 <body>
     Consulta Multitabla 23<br />
     <br />
-    {Descripcion}<br />
+    Directorio de clientes y vendedores (UNION)<br />
     <br />
-    {Consulta }<br />
+    SELECT nom_cliente AS nombre, &#39;Cliente&#39; AS tipo FROM Cliente UNION SELECT nom_vendedor, &#39;Vendedor&#39; FROM Vendedor ORDER BY nombre; <br />
     <form id="form2" runat="server">
-        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewMultitabla23" style="margin-right: 0px">
             <AlternatingRowStyle BackColor="#CCCCCC" />
+            <Columns>
+                <asp:BoundField DataField="nombre" HeaderText="nombre" ReadOnly="True" SortExpression="nombre" />
+                <asp:BoundField DataField="tipo" HeaderText="tipo" ReadOnly="True" SortExpression="tipo" />
+            </Columns>
             <FooterStyle BackColor="#CCCCCC" />
             <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
             <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -25,6 +30,11 @@
             <SortedDescendingCellStyle BackColor="#CAC9C9" />
             <SortedDescendingHeaderStyle BackColor="#383838" />
         </asp:GridView>
+        <asp:SqlDataSource ID="OrigenDatosGridViewMultitabla23" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT nom_cliente AS nombre, 'Cliente' AS tipo FROM Cliente
+UNION
+SELECT nom_vendedor, 'Vendedor' FROM Vendedor
+ORDER BY nombre;
+"></asp:SqlDataSource>
         <div>
             <br />
             <br />

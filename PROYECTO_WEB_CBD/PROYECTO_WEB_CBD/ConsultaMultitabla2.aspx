@@ -7,15 +7,25 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
 <link href="estilos.css" rel="stylesheet" /> </head>
+</head>
 <body>
     Consulta Multitabla 2<br />
     <br />
-    {Descripcion}<br />
+    Productos con su proveedor y pais
     <br />
-    {Consulta }<br />
+    <br />
+    SELECT p.nom_producto, c.nom_proveedor,pa.nom_pais<br />
+    FROM producto p<br />
+    INNER JOIN Proveedor pr ON p.id_proveedor =&nbsp; c.id_proveedor<br />
+    INNER JOIN Pais pa ON pr.id_pais = pa.id-pais;<br />
     <form id="form1" runat="server">
-        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigendatosGridViewMultitabla2">
             <AlternatingRowStyle BackColor="#CCCCCC" />
+            <Columns>
+                <asp:BoundField DataField="nom_producto" HeaderText="nom_producto" SortExpression="nom_producto" />
+                <asp:BoundField DataField="nom_proveedor" HeaderText="nom_proveedor" SortExpression="nom_proveedor" />
+                <asp:BoundField DataField="nom_pais" HeaderText="nom_pais" SortExpression="nom_pais" />
+            </Columns>
             <FooterStyle BackColor="#CCCCCC" />
             <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
             <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -25,6 +35,11 @@
             <SortedDescendingCellStyle BackColor="#CAC9C9" />
             <SortedDescendingHeaderStyle BackColor="#383838" />
         </asp:GridView>
+        <asp:SqlDataSource ID="OrigendatosGridViewMultitabla2" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT p.nom_producto, pr.nom_proveedor, pa.nom_pais
+FROM Producto p
+INNER JOIN Proveedor pr ON p.id_proveedor = pr.id_proveedor
+INNER JOIN Pais pa ON pr.id_pais = pa.id_pais;
+"></asp:SqlDataSource>
         <div>
             <br />
             <br />

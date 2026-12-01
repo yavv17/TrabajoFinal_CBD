@@ -7,15 +7,20 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
 <link href="estilos.css" rel="stylesheet" /> </head>
+</head>
 <body>
     Consulta Multitabla 22<br />
     <br />
-    {Descripcion}<br />
+    Combinaciones de plan con pago con tarjeta (CROSS JOIN)<br />
     <br />
-    {Consulta }<br />
+    SELECT pl.nom_plan, m.nom_metodo FROM PlanSuscripcion pl CROSS JOIN MetodoPago m WHERE m.nom_metodo LIKE &#39;Tarjeta%&#39;; <br />
     <form id="form2" runat="server">
-        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewMultitabla22">
             <AlternatingRowStyle BackColor="#CCCCCC" />
+            <Columns>
+                <asp:BoundField DataField="nom_plan" HeaderText="nom_plan" SortExpression="nom_plan" />
+                <asp:BoundField DataField="nom_metodo" HeaderText="nom_metodo" SortExpression="nom_metodo" />
+            </Columns>
             <FooterStyle BackColor="#CCCCCC" />
             <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
             <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -25,6 +30,11 @@
             <SortedDescendingCellStyle BackColor="#CAC9C9" />
             <SortedDescendingHeaderStyle BackColor="#383838" />
         </asp:GridView>
+        <asp:SqlDataSource ID="OrigenDatosGridViewMultitabla22" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT pl.nom_plan, m.nom_metodo
+FROM PlanSuscripcion pl
+CROSS JOIN MetodoPago m
+WHERE m.nom_metodo LIKE 'Tarjeta%';
+"></asp:SqlDataSource>
         <div>
             <br />
             <br />

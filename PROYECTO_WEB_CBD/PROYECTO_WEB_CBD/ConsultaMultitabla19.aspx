@@ -7,15 +7,20 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
 <link href="estilos.css" rel="stylesheet" /> </head>
+</head>
 <body>
     Consulta Multitabla 19<br />
     <br />
-    {Descripcion}<br />
+    Ingresos por sucursal <br />
     <br />
-    {Consulta }<br />
+    SELECT s.nom_sucursal, SUM(d.cantidad * p.precio_unitario) AS ingresos FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto INNER JOIN Venta v ON d.id_venta = v.id_venta INNER JOIN Vendedor ve ON v.id_vendedor = ve.id_vendedor INNER JOIN Sucursal s ON ve.id_sucursal = s.id_sucursal GROUP BY s.nom_sucursal; <br />
     <form id="form2" runat="server">
-        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginaldatosGridViewMultitabla19">
             <AlternatingRowStyle BackColor="#CCCCCC" />
+            <Columns>
+                <asp:BoundField DataField="nom_sucursal" HeaderText="nom_sucursal" SortExpression="nom_sucursal" />
+                <asp:BoundField DataField="ingresos" HeaderText="ingresos" ReadOnly="True" SortExpression="ingresos" />
+            </Columns>
             <FooterStyle BackColor="#CCCCCC" />
             <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
             <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -25,6 +30,14 @@
             <SortedDescendingCellStyle BackColor="#CAC9C9" />
             <SortedDescendingHeaderStyle BackColor="#383838" />
         </asp:GridView>
+        <asp:SqlDataSource ID="OriginaldatosGridViewMultitabla19" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT s.nom_sucursal, SUM(d.cantidad * p.precio_unitario) AS ingresos
+FROM DetalleVenta d
+INNER JOIN Producto p ON d.id_producto = p.id_producto
+INNER JOIN Venta v ON d.id_venta = v.id_venta
+INNER JOIN Vendedor ve ON v.id_vendedor = ve.id_vendedor
+INNER JOIN Sucursal s ON ve.id_sucursal = s.id_sucursal
+GROUP BY s.nom_sucursal;
+"></asp:SqlDataSource>
         <div>
             <br />
             <br />

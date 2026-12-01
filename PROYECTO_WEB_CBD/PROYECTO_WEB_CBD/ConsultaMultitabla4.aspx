@@ -7,19 +7,28 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
 <link href="estilos.css" rel="stylesheet" /> </head>
+</head>
 <body>
     <form id="form1" runat="server">
         <div>
             Consulta Multitabla 4<br />
             <br />
-            descripcion<br />
+            Productos de proveedores mexicanos <br />
             <br />
-            consulta
+            SELECT `p.nom_producto, pr.nom_proveedor
             <br />
+            FROM Producto p<br />
+            INNER JOIN&nbsp; Proveedor pr On p.id_proveedor = pr.id_proveedor<br />
+            INNER JOIN Pais pa ON pr.id_pais = pa.id_pais<br />
+            WHERE pa.nom_pais = &#39;Mexico&#39;;<br />
             <br />
         </div>
-        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewMultitabla4">
             <AlternatingRowStyle BackColor="#CCCCCC" />
+            <Columns>
+                <asp:BoundField DataField="nom_producto" HeaderText="nom_producto" SortExpression="nom_producto" />
+                <asp:BoundField DataField="nom_proveedor" HeaderText="nom_proveedor" SortExpression="nom_proveedor" />
+            </Columns>
             <FooterStyle BackColor="#CCCCCC" />
             <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
             <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -29,6 +38,12 @@
             <SortedDescendingCellStyle BackColor="#CAC9C9" />
             <SortedDescendingHeaderStyle BackColor="#383838" />
         </asp:GridView>
+        <asp:SqlDataSource ID="OrigenDatosGridViewMultitabla4" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT p.nom_producto, pr.nom_proveedor
+FROM Producto p
+INNER JOIN Proveedor pr ON p.id_proveedor = pr.id_proveedor
+INNER JOIN Pais pa ON pr.id_pais = pa.id_pais
+WHERE pa.nom_pais = 'México';
+"></asp:SqlDataSource>
         <br />
         <br />
         <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/PaginaPrincipal.aspx">Regresar inicio</asp:HyperLink>

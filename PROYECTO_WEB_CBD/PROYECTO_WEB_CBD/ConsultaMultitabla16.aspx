@@ -7,15 +7,20 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
 <link href="estilos.css" rel="stylesheet" /> </head>
+</head>
 <body>
     Consulta Multitabla 16<br />
     <br />
-    {Descripcion}<br />
+    Vendedores que han vendido mas de $50,000<br />
     <br />
-    {Consulta }<br />
+    SELECT ve.nom_vendedor, SUM(d.cantidad * p.precio_unitario) AS total_vendido FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto INNER JOIN Venta v ON d.id_venta = v.id_venta INNER JOIN Vendedor ve ON v.id_vendedor = ve.id_vendedor GROUP BY ve.nom_vendedor HAVING SUM(d.cantidad * p.precio_unitario) &gt; 50000 ORDER BY total_vendido DESC; <br />
     <form id="form2" runat="server">
-        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosGridViewMultitabla16">
             <AlternatingRowStyle BackColor="#CCCCCC" />
+            <Columns>
+                <asp:BoundField DataField="nom_vendedor" HeaderText="nom_vendedor" SortExpression="nom_vendedor" />
+                <asp:BoundField DataField="total_vendido" HeaderText="total_vendido" ReadOnly="True" SortExpression="total_vendido" />
+            </Columns>
             <FooterStyle BackColor="#CCCCCC" />
             <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
             <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -25,6 +30,15 @@
             <SortedDescendingCellStyle BackColor="#CAC9C9" />
             <SortedDescendingHeaderStyle BackColor="#383838" />
         </asp:GridView>
+        <asp:SqlDataSource ID="OriginalDatosGridViewMultitabla16" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT ve.nom_vendedor, SUM(d.cantidad * p.precio_unitario) AS total_vendido
+FROM DetalleVenta d
+INNER JOIN Producto p ON d.id_producto = p.id_producto
+INNER JOIN Venta v ON d.id_venta = v.id_venta
+INNER JOIN Vendedor ve ON v.id_vendedor = ve.id_vendedor
+GROUP BY ve.nom_vendedor
+HAVING SUM(d.cantidad * p.precio_unitario) &gt; 50000
+ORDER BY total_vendido DESC;
+"></asp:SqlDataSource>
         <div>
             <br />
             <br />

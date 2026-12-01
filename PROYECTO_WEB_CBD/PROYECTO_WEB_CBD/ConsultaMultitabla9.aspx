@@ -7,15 +7,21 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
 <link href="estilos.css" rel="stylesheet" /> </head>
+</head>
 <body>
     Consulta Multitabla 9<br />
     <br />
-    {Descripcion}<br />
+    Vendedores con su departamento y sucursal <br />
     <br />
-    {Consulta }<br />
+    SELECT v.nom_vendedor, d.nom_departamento, s.nom_sucursal FROM Vendedor v INNER JOIN Departamento d ON v.id_departamento = d.id_departamento INNER JOIN Sucursal s ON v.id_sucursal = s.id_sucursal; <br />
     <form id="form1" runat="server">
-        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosGridViewMultitabla9">
             <AlternatingRowStyle BackColor="#CCCCCC" />
+            <Columns>
+                <asp:BoundField DataField="nom_vendedor" HeaderText="nom_vendedor" SortExpression="nom_vendedor" />
+                <asp:BoundField DataField="nom_departamento" HeaderText="nom_departamento" SortExpression="nom_departamento" />
+                <asp:BoundField DataField="nom_sucursal" HeaderText="nom_sucursal" SortExpression="nom_sucursal" />
+            </Columns>
             <FooterStyle BackColor="#CCCCCC" />
             <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
             <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -25,6 +31,11 @@
             <SortedDescendingCellStyle BackColor="#CAC9C9" />
             <SortedDescendingHeaderStyle BackColor="#383838" />
         </asp:GridView>
+        <asp:SqlDataSource ID="OriginalDatosGridViewMultitabla9" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT v.nom_vendedor, d.nom_departamento, s.nom_sucursal
+FROM Vendedor v
+INNER JOIN Departamento d ON v.id_departamento = d.id_departamento
+INNER JOIN Sucursal s ON v.id_sucursal = s.id_sucursal;
+"></asp:SqlDataSource>
         <div>
             <br />
             <br />

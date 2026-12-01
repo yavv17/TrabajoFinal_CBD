@@ -7,15 +7,20 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
 <link href="estilos.css" rel="stylesheet" /> </head>
+</head>
 <body>
     Consulta Multitabla 14<br />
     <br />
-    {Descripcion}<br />
+    Total de cada venta <br />
     <br />
-    {Consulta }<br />
+    SELECT d.id_venta, SUM(d.cantidad * p.precio_unitario) AS total_venta FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto GROUP BY d.id_venta ORDER BY d.id_venta; <br />
     <form id="form2" runat="server">
-        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosgridViewMultitabla14">
             <AlternatingRowStyle BackColor="#CCCCCC" />
+            <Columns>
+                <asp:BoundField DataField="id_venta" HeaderText="id_venta" SortExpression="id_venta" />
+                <asp:BoundField DataField="total_venta" HeaderText="total_venta" ReadOnly="True" SortExpression="total_venta" />
+            </Columns>
             <FooterStyle BackColor="#CCCCCC" />
             <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
             <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -25,6 +30,12 @@
             <SortedDescendingCellStyle BackColor="#CAC9C9" />
             <SortedDescendingHeaderStyle BackColor="#383838" />
         </asp:GridView>
+        <asp:SqlDataSource ID="OriginalDatosgridViewMultitabla14" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT d.id_venta, SUM(d.cantidad * p.precio_unitario) AS total_venta
+FROM DetalleVenta d
+INNER JOIN Producto p ON d.id_producto = p.id_producto
+GROUP BY d.id_venta
+ORDER BY d.id_venta;
+"></asp:SqlDataSource>
         <div>
             <br />
             <br />

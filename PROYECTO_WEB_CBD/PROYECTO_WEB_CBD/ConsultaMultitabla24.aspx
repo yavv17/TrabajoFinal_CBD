@@ -7,15 +7,22 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
 <link href="estilos.css" rel="stylesheet" /> </head>
+</head>
 <body>
     Consulta Multitabla 24<br />
     <br />
-    {Descripcion}<br />
+    Productos que compro el cliente Carlos Pérez Gómez<br />
     <br />
-    {Consulta }<br />
+    SELECT v.id_venta, v.fecha_venta, p.nom_producto, d.cantidad FROM Cliente c INNER JOIN Venta v ON c.id_cliente = v.id_cliente INNER JOIN DetalleVenta d ON v.id_venta = d.id_venta INNER JOIN Producto p ON d.id_producto = p.id_producto WHERE c.nom_cliente = &#39;Carlos Pérez Gómez&#39;; <br />
     <form id="form2" runat="server">
-        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_venta" DataSourceID="OrigenDatosGridViewMultitabla24">
             <AlternatingRowStyle BackColor="#CCCCCC" />
+            <Columns>
+                <asp:BoundField DataField="id_venta" HeaderText="id_venta" InsertVisible="False" ReadOnly="True" SortExpression="id_venta" />
+                <asp:BoundField DataField="fecha_venta" HeaderText="fecha_venta" SortExpression="fecha_venta" />
+                <asp:BoundField DataField="nom_producto" HeaderText="nom_producto" SortExpression="nom_producto" />
+                <asp:BoundField DataField="cantidad" HeaderText="cantidad" SortExpression="cantidad" />
+            </Columns>
             <FooterStyle BackColor="#CCCCCC" />
             <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
             <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -25,6 +32,13 @@
             <SortedDescendingCellStyle BackColor="#CAC9C9" />
             <SortedDescendingHeaderStyle BackColor="#383838" />
         </asp:GridView>
+        <asp:SqlDataSource ID="OrigenDatosGridViewMultitabla24" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT v.id_venta, v.fecha_venta, p.nom_producto, d.cantidad
+FROM Cliente c
+INNER JOIN Venta v ON c.id_cliente = v.id_cliente
+INNER JOIN DetalleVenta d ON v.id_venta = d.id_venta
+INNER JOIN Producto p ON d.id_producto = p.id_producto
+WHERE c.nom_cliente = 'Carlos Pérez Gómez';
+"></asp:SqlDataSource>
         <div>
             <br />
             <br />

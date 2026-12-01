@@ -7,15 +7,20 @@
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title></title>
 <link href="estilos.css" rel="stylesheet" /> </head>
+</head>
 <body>
     Consulta Multitabla 18<br />
     <br />
-    {Descripcion}<br />
+    Ingresos por categoria<br />
     <br />
-    {Consulta }<br />
+    SELECT c.nom_categoria, SUM(d.cantidad * p.precio_unitario) AS ingresos FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto INNER JOIN Categoria c ON p.id_categoria = c.id_categoria GROUP BY c.nom_categoria ORDER BY ingresos DESC; <br />
     <form id="form2" runat="server">
-        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical">
+        <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosGridViewMultitabla18">
             <AlternatingRowStyle BackColor="#CCCCCC" />
+            <Columns>
+                <asp:BoundField DataField="nom_categoria" HeaderText="nom_categoria" SortExpression="nom_categoria" />
+                <asp:BoundField DataField="ingresos" HeaderText="ingresos" ReadOnly="True" SortExpression="ingresos" />
+            </Columns>
             <FooterStyle BackColor="#CCCCCC" />
             <HeaderStyle BackColor="Black" Font-Bold="True" ForeColor="White" />
             <PagerStyle BackColor="#999999" ForeColor="Black" HorizontalAlign="Center" />
@@ -25,6 +30,13 @@
             <SortedDescendingCellStyle BackColor="#CAC9C9" />
             <SortedDescendingHeaderStyle BackColor="#383838" />
         </asp:GridView>
+        <asp:SqlDataSource ID="OriginalDatosGridViewMultitabla18" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT c.nom_categoria, SUM(d.cantidad * p.precio_unitario) AS ingresos
+FROM DetalleVenta d
+INNER JOIN Producto p ON d.id_producto = p.id_producto
+INNER JOIN Categoria c ON p.id_categoria = c.id_categoria
+GROUP BY c.nom_categoria
+ORDER BY ingresos DESC;
+"></asp:SqlDataSource>
         <div>
             <br />
             <br />

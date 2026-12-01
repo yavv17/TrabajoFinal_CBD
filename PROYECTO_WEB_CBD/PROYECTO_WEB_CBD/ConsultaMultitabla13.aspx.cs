@@ -13,5 +13,12 @@ namespace PROYECTO_WEB_CBD
         {
 
         }
+
+        protected void OrigenDatosGridViewMultitabla13_Selecting(object sender, SqlDataSourceSelectingEventArgs e)
+        {
+
+
+
+        }
     }
 }
