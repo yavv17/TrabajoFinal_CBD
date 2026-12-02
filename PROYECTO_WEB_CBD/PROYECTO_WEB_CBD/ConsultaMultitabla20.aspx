@@ -41,6 +41,7 @@
 FROM Producto p
 INNER JOIN Proveedor pr ON p.id_proveedor = pr.id_proveedor
 GROUP BY pr.nom_proveedor;
+
 "></asp:SqlDataSource>
         <div>
             <br />

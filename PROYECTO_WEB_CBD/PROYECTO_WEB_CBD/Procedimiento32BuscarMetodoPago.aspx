@@ -10,7 +10,7 @@
 <body>
     <form id="form1" runat="server">
         <div>
-            Procedimiento32 {Buscar Metodo de Pago}<br />
+            Procedimiento 32 <br />
             <br />
             Buscar Metodo de Pago<br />
             <br />

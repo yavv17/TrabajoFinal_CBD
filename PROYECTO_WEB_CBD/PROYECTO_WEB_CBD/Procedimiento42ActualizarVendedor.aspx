@@ -10,7 +10,7 @@
 <body>
     <form id="form1" runat="server">
         <div>
-            Procedimiento42 {Actualizar Vendedor}<br />
+            Procedimiento 42<br />
             <br />
             Actualizar Vendedor<br />
             <br />
