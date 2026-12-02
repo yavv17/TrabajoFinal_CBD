@@ -10,7 +10,7 @@
 <body>
     <form id="form1" runat="server">
         <div>
-            Procedimiento 8 {Buscar Giro}<br />
+            Procedimiento 8 <br />
             <br />
             Buscar Giro<br />
             <br />

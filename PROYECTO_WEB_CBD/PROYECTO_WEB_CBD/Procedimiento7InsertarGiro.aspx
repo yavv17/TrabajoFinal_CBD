@@ -10,7 +10,10 @@
 <body>
     <form id="form1" runat="server">
         <div>
-            Procedimiento 7 {Insertar Giro}<br />
+            Procedimiento 7 
+            <br />
+            <br />
+            Insertar Giro<br />
             <br />
             ID:<asp:TextBox ID="TextBox1" runat="server"></asp:TextBox>
             <br />

@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Consultasencilla22.aspx.cs" Inherits="PROYECTO_WEB_CBD.Consultasencilla22" %>
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="ConsultaSencilla22.aspx.cs" Inherits="PROYECTO_WEB_CBD.Consultasencilla22" %>
 
 <!DOCTYPE html>
 

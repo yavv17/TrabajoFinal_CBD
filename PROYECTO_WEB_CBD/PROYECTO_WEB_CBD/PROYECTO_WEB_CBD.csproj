@@ -104,7 +104,7 @@
     <Content Include="ConsultaSencilla2.aspx" />
     <Content Include="ConsultaSencilla20.aspx" />
     <Content Include="ConsultaSencilla21.aspx" />
-    <Content Include="Consultasencilla22.aspx" />
+    <Content Include="ConsultaSencilla22.aspx" />
     <Content Include="ConsultaSencilla23.aspx" />
     <Content Include="ConsultaSencilla24.aspx" />
     <Content Include="ConsultaSencilla25.aspx" />
@@ -445,12 +445,12 @@
     <Compile Include="ConsultaSencilla21.aspx.designer.cs">
       <DependentUpon>ConsultaSencilla21.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Consultasencilla22.aspx.cs">
-      <DependentUpon>Consultasencilla22.aspx</DependentUpon>
+    <Compile Include="ConsultaSencilla22.aspx.cs">
+      <DependentUpon>ConsultaSencilla22.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Consultasencilla22.aspx.designer.cs">
-      <DependentUpon>Consultasencilla22.aspx</DependentUpon>
+    <Compile Include="ConsultaSencilla22.aspx.designer.cs">
+      <DependentUpon>ConsultaSencilla22.aspx</DependentUpon>
     </Compile>
     <Compile Include="ConsultaSencilla23.aspx.cs">
       <DependentUpon>ConsultaSencilla23.aspx</DependentUpon>

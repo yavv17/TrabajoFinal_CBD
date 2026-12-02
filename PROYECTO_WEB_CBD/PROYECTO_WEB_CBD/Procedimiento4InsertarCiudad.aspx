@@ -10,7 +10,10 @@
 <body>
     <form id="form1" runat="server">
         <div>
-            Procedimeinto 4 {Insertar Cidudad}<br />
+            Procedimiento 4
+            <br />
+            <br />
+            Insertar Ciudad<br />
             <br />
             ID:<asp:TextBox ID="TextBox1" runat="server"></asp:TextBox>
             <br />
