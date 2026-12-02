@@ -10,7 +10,7 @@
 <body>
     <form id="form1" runat="server">
         <div>
-            Procedimiento28 {Insertar Plan de Suscripcion}<br />
+            Procedimiento 28<br />
             <br />
             Insertar Plan de Suscripcion<br />
             <br />

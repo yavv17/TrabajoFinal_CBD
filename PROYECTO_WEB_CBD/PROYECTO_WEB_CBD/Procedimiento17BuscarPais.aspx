@@ -10,8 +10,9 @@
 <body>
     <form id="form1" runat="server">
         <div>
-            Procedimeinto17 {Buscar Pais}<br />
+            Procedimiento 17 <br />
             <br />
+            Buscar Pais<br />
             <br />
             ID:<asp:TextBox ID="TextBox1" runat="server"></asp:TextBox>
             <br />

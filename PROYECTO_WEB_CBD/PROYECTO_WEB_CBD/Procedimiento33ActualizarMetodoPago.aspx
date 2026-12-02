@@ -10,7 +10,7 @@
 <body>
     <form id="form1" runat="server">
         <div>
-            Procedimiento33 {Actualizar Metodo de Pago}<br />
+            Procedimiento 33<br />
             <br />
             Actualizar Metodo de Pago<br />
             <br />

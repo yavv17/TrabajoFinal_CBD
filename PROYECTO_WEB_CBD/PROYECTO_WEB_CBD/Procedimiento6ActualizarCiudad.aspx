@@ -10,7 +10,8 @@
 <body>
     <form id="form1" runat="server">
         <div>
-            Procedimeinto 6 {Actualizar Cidudad}<br />
+            Procedimiento 6
+            <br />
             <br />
             Actualizar Ciudad<br />
             <br />

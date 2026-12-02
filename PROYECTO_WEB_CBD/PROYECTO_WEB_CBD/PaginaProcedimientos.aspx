@@ -27,7 +27,7 @@
             <div class="grid">
 
                 <section class="tarjeta">
-                    <h2 class="tarjeta-titulo"><span class="numero">1</span> Estado</h2>
+                    <h2 class="tarjeta-titulo"><span class="numero">1</span> Estado </h2>
                     <div class="acciones">
                         <asp:HyperLink ID="HyperLink2" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento1InsertarEstado.aspx"><span class="tag tag-insertar">Insertar</span> Estado</asp:HyperLink>
                         <asp:HyperLink ID="HyperLink3" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento2BuscarEstado.aspx"><span class="tag tag-buscar">Buscar</span> Estado</asp:HyperLink>
@@ -38,9 +38,9 @@
                 <section class="tarjeta">
                     <h2 class="tarjeta-titulo"><span class="numero">2</span> Ciudad</h2>
                     <div class="acciones">
-                        <asp:HyperLink ID="HyperLink6" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento4InsertarCiudad.aspx"><span class="tag tag-insertar">Insertar</span> Ciudad</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink6" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento4InsertarCiudad.aspx"><span class="tag tag-insertar">Insertar (DropDownList)</span> Ciudad</asp:HyperLink>
                         <asp:HyperLink ID="HyperLink7" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento5BuscarCiudad.aspx"><span class="tag tag-buscar">Buscar</span> Ciudad</asp:HyperLink>
-                        <asp:HyperLink ID="HyperLink8" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento6ActualizarCiudad.aspx"><span class="tag tag-actualizar">Actualizar</span> Ciudad</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink8" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento6ActualizarCiudad.aspx"><span class="tag tag-actualizar">Actualizar (DropDownList)</span> Ciudad</asp:HyperLink>
                     </div>
                 </section>
 
@@ -56,18 +56,18 @@
                 <section class="tarjeta">
                     <h2 class="tarjeta-titulo"><span class="numero">4</span> Empresa</h2>
                     <div class="acciones">
-                        <asp:HyperLink ID="HyperLink12" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento10InsertarEmpresa.aspx"><span class="tag tag-insertar">Insertar</span> Empresa</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink12" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento10InsertarEmpresa.aspx"><span class="tag tag-insertar">Insertar (DropDownList)</span> Empresa</asp:HyperLink>
                         <asp:HyperLink ID="HyperLink13" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento11BuscarEmpresa.aspx"><span class="tag tag-buscar">Buscar</span> Empresa</asp:HyperLink>
-                        <asp:HyperLink ID="HyperLink14" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento12ActualizarEmpresa.aspx"><span class="tag tag-actualizar">Actualizar</span> Empresa</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink14" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento12ActualizarEmpresa.aspx"><span class="tag tag-actualizar">Actualizar (DropDownList)</span> Empresa</asp:HyperLink>
                     </div>
                 </section>
 
                 <section class="tarjeta">
                     <h2 class="tarjeta-titulo"><span class="numero">5</span> Cliente</h2>
                     <div class="acciones">
-                        <asp:HyperLink ID="HyperLink15" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento13InsertarCliente.aspx"><span class="tag tag-insertar">Insertar</span> Cliente</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink15" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento13InsertarCliente.aspx"><span class="tag tag-insertar">Insertar (DropDownList)</span> Cliente</asp:HyperLink>
                         <asp:HyperLink ID="HyperLink16" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento14BuscarCliente.aspx"><span class="tag tag-buscar">Buscar</span> Cliente</asp:HyperLink>
-                        <asp:HyperLink ID="HyperLink17" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento15ActualizarCliente.aspx"><span class="tag tag-actualizar">Actualizar</span> Cliente</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink17" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento15ActualizarCliente.aspx"><span class="tag tag-actualizar">Actualizar (DropDownList)</span> Cliente</asp:HyperLink>
                     </div>
                 </section>
 
@@ -83,9 +83,9 @@
                 <section class="tarjeta">
                     <h2 class="tarjeta-titulo"><span class="numero">7</span> Proveedor</h2>
                     <div class="acciones">
-                        <asp:HyperLink ID="HyperLink21" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento19InsertarProveedor.aspx"><span class="tag tag-insertar">Insertar</span> Proveedor</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink21" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento19InsertarProveedor.aspx"><span class="tag tag-insertar">Insertar (DropDownList)</span> Proveedor</asp:HyperLink>
                         <asp:HyperLink ID="HyperLink22" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento20BuscarProveedor.aspx"><span class="tag tag-buscar">Buscar</span> Proveedor</asp:HyperLink>
-                        <asp:HyperLink ID="HyperLink23" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento21ActuallizarProveeedor.aspx"><span class="tag tag-actualizar">Actualizar</span> Proveedor</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink23" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento21ActuallizarProveeedor.aspx"><span class="tag tag-actualizar">Actualizar (DropDownList)</span> Proveedor</asp:HyperLink>
                     </div>
                 </section>
 
@@ -101,9 +101,9 @@
                 <section class="tarjeta">
                     <h2 class="tarjeta-titulo"><span class="numero">9</span> Producto</h2>
                     <div class="acciones">
-                        <asp:HyperLink ID="HyperLink27" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento25InsertarProducto.aspx"><span class="tag tag-insertar">Insertar</span> Producto</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink27" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento25InsertarProducto.aspx"><span class="tag tag-insertar">Insertar (DropDownList)</span> Producto</asp:HyperLink>
                         <asp:HyperLink ID="HyperLink28" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento26BuscarProducto.aspx"><span class="tag tag-buscar">Buscar</span> Producto</asp:HyperLink>
-                        <asp:HyperLink ID="HyperLink29" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento27ActualizarProducto.aspx"><span class="tag tag-actualizar">Actualizar</span> Producto</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink29" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento27ActualizarProducto.aspx"><span class="tag tag-actualizar">Actualizar (DropDownList)</span> Producto</asp:HyperLink>
                     </div>
                 </section>
 
@@ -137,36 +137,36 @@
                 <section class="tarjeta">
                     <h2 class="tarjeta-titulo"><span class="numero">13</span> Sucursal</h2>
                     <div class="acciones">
-                        <asp:HyperLink ID="HyperLink39" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento37InsertarSucursal.aspx"><span class="tag tag-insertar">Insertar</span> Sucursal</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink39" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento37InsertarSucursal.aspx"><span class="tag tag-insertar">Insertar (DropDownList)</span> Sucursal</asp:HyperLink>
                         <asp:HyperLink ID="HyperLink40" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento38BuscarSucursal.aspx"><span class="tag tag-buscar">Buscar</span> Sucursal</asp:HyperLink>
-                        <asp:HyperLink ID="HyperLink41" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento39ActualizarSucursal.aspx"><span class="tag tag-actualizar">Actualizar</span> Sucursal</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink41" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento39ActualizarSucursal.aspx"><span class="tag tag-actualizar">Actualizar (DropDownList)</span> Sucursal</asp:HyperLink>
                     </div>
                 </section>
 
                 <section class="tarjeta">
                     <h2 class="tarjeta-titulo"><span class="numero">14</span> Vendedor</h2>
                     <div class="acciones">
-                        <asp:HyperLink ID="HyperLink42" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento40InsertarVendedor.aspx"><span class="tag tag-insertar">Insertar</span> Vendedor</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink42" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento40InsertarVendedor.aspx"><span class="tag tag-insertar">Insertar (DropDownList)</span> Vendedor</asp:HyperLink>
                         <asp:HyperLink ID="HyperLink43" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento41BuscarVendedor.aspx"><span class="tag tag-buscar">Buscar</span> Vendedor</asp:HyperLink>
-                        <asp:HyperLink ID="HyperLink44" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento42ActualizarVendedor.aspx"><span class="tag tag-actualizar">Actualizar</span> Vendedor</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink44" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento42ActualizarVendedor.aspx"><span class="tag tag-actualizar">Actualizar (DropDownList)</span> Vendedor</asp:HyperLink>
                     </div>
                 </section>
 
                 <section class="tarjeta">
                     <h2 class="tarjeta-titulo"><span class="numero">15</span> Venta</h2>
                     <div class="acciones">
-                        <asp:HyperLink ID="HyperLink45" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento43InsertarVenta.aspx"><span class="tag tag-insertar">Insertar</span> Venta</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink45" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento43InsertarVenta.aspx"><span class="tag tag-insertar">Insertar (Calendar, DropDownList)</span> Venta</asp:HyperLink>
                         <asp:HyperLink ID="HyperLink46" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento44BuscarVenta.aspx"><span class="tag tag-buscar">Buscar</span> Venta</asp:HyperLink>
-                        <asp:HyperLink ID="HyperLink47" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento45ActualizarVenta.aspx"><span class="tag tag-actualizar">Actualizar</span> Venta</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink47" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento45ActualizarVenta.aspx"><span class="tag tag-actualizar">Actualizar (Calendar, DropDownList)</span> Venta</asp:HyperLink>
                     </div>
                 </section>
 
                 <section class="tarjeta">
                     <h2 class="tarjeta-titulo"><span class="numero">16</span> Detalle de Venta</h2>
                     <div class="acciones">
-                        <asp:HyperLink ID="HyperLink48" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento46InsertarDetalleVenta.aspx"><span class="tag tag-insertar">Insertar</span> Detalle de Venta</asp:HyperLink>
-                        <asp:HyperLink ID="HyperLink49" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento47BuscarDetalleVenta.aspx"><span class="tag tag-buscar">Buscar</span> Detalle de Venta</asp:HyperLink>
-                        <asp:HyperLink ID="HyperLink50" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento48ActualizarDetalleVenta.aspx"><span class="tag tag-actualizar">Actualizar</span> Detalle de Venta</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink48" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento46InsertarDetalleVenta.aspx"><span class="tag tag-insertar">Insertar (DropDownList)</span> Detalle de Venta</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink49" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento47BuscarDetalleVenta.aspx"><span class="tag tag-buscar">Buscar </span> Detalle de Venta</asp:HyperLink>
+                        <asp:HyperLink ID="HyperLink50" runat="server" CssClass="accion" NavigateUrl="~/Procedimiento48ActualizarDetalleVenta.aspx"><span class="tag tag-actualizar">Actualizar (DropDownList)</span> Detalle de Venta</asp:HyperLink>
                     </div>
                 </section>
 

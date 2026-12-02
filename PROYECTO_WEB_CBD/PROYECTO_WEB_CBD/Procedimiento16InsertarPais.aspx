@@ -10,7 +10,7 @@
 <body>
     <form id="form1" runat="server">
         <div>
-            Procedimeinto16 {Insertar Pais}<br />
+            Procedimiento 16 <br />
             <br />
             Insertar Pais
             <br />
