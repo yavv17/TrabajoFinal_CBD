@@ -12,8 +12,8 @@
             <br />
             Productos con precios entre $2000 y $5000.<br />
             <br />
-            <pre class="sql-box">SELECT nom_producto, precio_unitario<p>
-                FROM Producto</p>
+           <pre class="sql-box">SELECT nom_producto, precio_unitario
+            FROM Producto
             WHERE precio_unitario BETWEEN 2000 AND 5000;</pre><br />
             <br />
             <br />

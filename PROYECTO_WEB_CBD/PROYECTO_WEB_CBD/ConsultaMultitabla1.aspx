@@ -15,9 +15,9 @@
             <br />
             Productos con el nombre de su categoria <br />
             <br />
-            <pre class="sql-box">SELECT p.nom_producto, c.nom_categoria</pre>
+            <pre class="sql-box">SELECT p.nom_producto, c.nom_categoria 
             FROM producto p<br />
-            INNER JOIN categoria c ON p.id_categoria =&nbsp; c.id_categoria;<br />
+            INNER JOIN categoria c ON p.id_categoria =&nbsp; c.id_categoria; </pre><br />
             <br />
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewMultitabla1">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

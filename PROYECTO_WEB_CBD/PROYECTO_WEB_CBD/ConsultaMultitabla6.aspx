@@ -13,10 +13,10 @@
     <br />
     Clientes con sus ciudad y estado <br />
     <br />
-    <pre class="sql-box">SELECT c.nom_cliente, ci.nom_ciudad , es,nom:_estado</pre>
+    <pre class="sql-box">SELECT c.nom_cliente, ci.nom_ciudad , es,nom:_estado
     FROM Cliente c<br />
     INNER JOIN Ciudad ci ON c.id_Ciudad = ci.id_ciudad<br />
-    INNER JOIN Estado es ON ci.id_estado = es.id_estado;<br />
+    INNER JOIN Estado es ON ci.id_estado = es.id_estado;</pre><br />
     <form id="form1" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosGridViewMultitabla6">
             <AlternatingRowStyle BackColor="#CCCCCC" />

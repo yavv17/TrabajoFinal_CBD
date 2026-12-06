@@ -13,10 +13,10 @@
     <br />
     Productos de la categoria Ciberseguridad <br />
     <br />
-    <pre class="sql-box">SELECT p.nom_producto, p.precio_unitario</pre>
+    <pre class="sql-box">SELECT p.nom_producto, p.precio_unitario
     FROM Producto p <br />
     INNER JOIN categoria c ON p.id_categoria = c.id_categoria
-    <br />
+    </pre><br />
     Categoria <br />
     <form id="form1" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewMultitabla">
