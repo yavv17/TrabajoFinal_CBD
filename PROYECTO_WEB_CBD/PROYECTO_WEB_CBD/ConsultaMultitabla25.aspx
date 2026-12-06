@@ -13,7 +13,7 @@
     <br />
     Productos que nunca se han vendido<br />
     <br />
-    SELECT p.nom_producto FROM Producto p LEFT JOIN DetalleVenta d ON p.id_producto = d.id_producto WHERE d.id_detalle IS NULL; <br />
+    <pre class="sql-box">SELECT p.nom_producto FROM Producto p LEFT JOIN DetalleVenta d ON p.id_producto = d.id_producto WHERE d.id_detalle IS NULL;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewMultitabla25">
             <AlternatingRowStyle BackColor="#CCCCCC" />

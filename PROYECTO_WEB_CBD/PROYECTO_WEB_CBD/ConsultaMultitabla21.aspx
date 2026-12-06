@@ -13,7 +13,7 @@
     <br />
     Ciudades y sucursales (FULL OUTER JOIN)<br />
     <br />
-    SELECT ci.nom_ciudad, s.nom_sucursal FROM Ciudad ci FULL OUTER JOIN Sucursal s ON ci.id_ciudad = s.id_ciudad; <br />
+    <pre class="sql-box">SELECT ci.nom_ciudad, s.nom_sucursal FROM Ciudad ci FULL OUTER JOIN Sucursal s ON ci.id_ciudad = s.id_ciudad;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewMultitabla21">
             <AlternatingRowStyle BackColor="#CCCCCC" />

@@ -13,7 +13,7 @@
             <br />
             Ventas realizadas en ek primer trimestre de 2026<br />
             <br />
-            SELECT id_venta, fecha_venta, id_cliente FROM Venta WHERE fecha_venta BETWEEN &#39;2026-01-01&#39; AND &#39;2026-03-31&#39;; <br />
+            <pre class="sql-box">SELECT id_venta, fecha_venta, id_cliente FROM Venta WHERE fecha_venta BETWEEN &#39;2026-01-01&#39; AND &#39;2026-03-31&#39;;</pre>
     <form id="form2" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_venta" DataSourceID="OrigenDatosGridViewSencilla18">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

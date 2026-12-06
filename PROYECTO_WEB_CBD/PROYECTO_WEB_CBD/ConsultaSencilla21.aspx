@@ -13,7 +13,7 @@
             <br />
             Cuantas ventas hizo cada vendedor <br />
             <br />
-            SELECT id_vendedor, COUNT(*) AS ventas_realizadas FROM Venta GROUP BY id_vendedor ORDER BY ventas_realizadas DESC; <br />
+            <pre class="sql-box">SELECT id_vendedor, COUNT(*) AS ventas_realizadas FROM Venta GROUP BY id_vendedor ORDER BY ventas_realizadas DESC;</pre>
     <form id="form2" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewSencilla21">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

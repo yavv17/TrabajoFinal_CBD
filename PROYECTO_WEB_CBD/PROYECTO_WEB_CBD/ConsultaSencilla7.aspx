@@ -10,9 +10,9 @@
 <body>
             Consulta Sencilla 7<br />
             <br />
-            Productos que empizan con la letra A<br />
+            Productos que empizan con la letra A.<br />
             <br />
-            SELECT nom_producto FROM Producto<br />
+            <pre class="sql-box">SELECT nom_producto FROM Producto</pre><br />
             WHERE nom_producto LIKE &#39;A%&#39;<br />
             <form id="form1" runat="server">
                 <asp:GridView ID="GridView1" runat="server" AutoGenerateColumns="False" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" DataSourceID="OrigenDatosConsultaSencilla7" ForeColor="Black" GridLines="Vertical">

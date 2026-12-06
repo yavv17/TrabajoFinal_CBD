@@ -13,7 +13,7 @@
     <br />
     Clientes del estado de Jalisco<br />
     <br />
-    SELECT c.nom_cliente, ci.nom_ciudad FROM Cliente c INNER JOIN Ciudad ci ON c.id_ciudad = ci.id_ciudad INNER JOIN Estado es ON ci.id_estado = es.id_estado WHERE es.nom_estado = &#39;Jalisco&#39;;<br />
+    <pre class="sql-box">SELECT c.nom_cliente, ci.nom_ciudad FROM Cliente c INNER JOIN Ciudad ci ON c.id_ciudad = ci.id_ciudad INNER JOIN Estado es ON ci.id_estado = es.id_estado WHERE es.nom_estado = &#39;Jalisco&#39;;</pre>
     <form id="form1" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosGridViewMultitabla7">
             <AlternatingRowStyle BackColor="#CCCCCC" />

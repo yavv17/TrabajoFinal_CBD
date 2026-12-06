@@ -10,11 +10,11 @@
 <body>
     Consulta Sencilla 13<br />
             <br />
-            Producto mas caro (con subconsulta)<br />
+            Producto mas caro (con subconsulta).<br />
             <br />
-            SELECT id_producto, precio_unitario<p>
+            <pre class="sql-box">SELECT id_producto, precio_unitario<p>
         FROM Producto</p>
-    WHERE precio_unitario = (SELECT MAX(precio_unitario) FROM Producto)<br />
+    WHERE precio_unitario = (SELECT MAX(precio_unitario) FROM Producto)</pre><br />
     <form id="form2" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_producto" DataSourceID="OrigenDatosConsultaSencilla13">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

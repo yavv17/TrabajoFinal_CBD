@@ -13,7 +13,7 @@
     <br />
     Sucursales con sus ciudad y estado (join con WHERE)<br />
             <br />
-            SELECT s.nom_sucursal, ci.nom_ciudad, es.nom_estado FROM Sucursal s, Ciudad ci, Estado es WHERE s.id_ciudad = ci.id_ciudad AND ci.id_estado = es.id_estado;<br />
+            <pre class="sql-box">SELECT s.nom_sucursal, ci.nom_ciudad, es.nom_estado FROM Sucursal s, Ciudad ci, Estado es WHERE s.id_ciudad = ci.id_ciudad AND ci.id_estado = es.id_estado;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosGriViewmultitabla10">
             <AlternatingRowStyle BackColor="#CCCCCC" />

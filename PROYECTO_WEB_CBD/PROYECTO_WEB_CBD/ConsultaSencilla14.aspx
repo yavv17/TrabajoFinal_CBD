@@ -4,20 +4,25 @@
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-    <title></title>
-<link href="estilos.css" rel="stylesheet" /> </head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consulta Sencilla 14</title>
+    <link href="estilos.css" rel="stylesheet" />
+</head>
 <body>
-            Consulta Sencilla 14<br />
-            <br />
-            Clientes cuya segunda letra de su nombre sea &#39;a&#39;<br />
-            <br />
-            SELECT nom_cliente<p>
-                FROM Cliente</p>
-            <p>
-                WHERE nom_cliente LIKE &#39;_a%&#39;</p>
-            ORDER BY nom_cliente ASC<br />
     <form id="form1" runat="server">
+        <div>
+            Consulta Sencilla 14
+            <br />
+            <br />
+            Clientes cuya segunda letra de su nombre sea 'a'.
+            <br />
+            <br />
+            <pre class="sql-box">SELECT nom_cliente
+FROM Cliente
+WHERE nom_cliente LIKE '_a%'
+ORDER BY nom_cliente ASC;</pre>
+            <br />
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosConsultaSencilla14">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
                 <Columns>
@@ -41,7 +46,6 @@ ORDER BY nom_cliente ASC;"></asp:SqlDataSource>
             <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/PaginaPrincipal.aspx">Regresar inicio</asp:HyperLink>
             <br />
             <asp:HyperLink ID="HyperLink2" runat="server" NavigateUrl="~/PaginaConsultasSencillas.aspx">Regresar consultas sencillas</asp:HyperLink>
-        <div>
         </div>
     </form>
 </body>

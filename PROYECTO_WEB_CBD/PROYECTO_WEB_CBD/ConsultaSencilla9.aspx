@@ -10,10 +10,10 @@
 <body>
             Consulta Sencilla 9<br />
             <br />
-            Producto mas barato<br />
+            Producto mas barato.<br />
             <br />
-            SELECT min(precio_unitario) AS precio_minimo<p>
-                FROM Producto</p>
+            <pre class="sql-box">SELECT min(precio_unitario) AS precio_minimo<p>
+                FROM Producto</p></pre><br />
             <br />
     <form id="form1" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosConsultaSencilla9">

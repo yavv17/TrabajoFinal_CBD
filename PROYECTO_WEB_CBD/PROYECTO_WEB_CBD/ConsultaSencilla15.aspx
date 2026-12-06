@@ -10,11 +10,11 @@
 <body>
     Consulta Sencilla 15<br />
             <br />
-            Clientes con correo .mx<br />
+            Clientes con correo .mx.<br />
             <br />
-            SELECT nom_cliente, correo_cliente<p>
+            <pre class="sql-box">SELECT nom_cliente, correo_cliente<p>
         FROM Cliente</p>
-    WHERE correo_cliente LIKE &#39;%.mx&#39;<br />
+    WHERE correo_cliente LIKE &#39;%.mx&#39;</pre><br />
     <form id="form2" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosConsultaSencilla15">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

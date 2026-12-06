@@ -123,13 +123,13 @@ namespace PROYECTO_WEB_CBD
         protected global::System.Web.UI.WebControls.HyperLink HyperLink18;
 
         /// <summary>
-        /// Control HyperLink26.
+        /// Control HyperLink30.
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.HyperLink HyperLink26;
+        protected global::System.Web.UI.WebControls.HyperLink HyperLink30;
 
         /// <summary>
         /// Control HyperLink27.
@@ -159,24 +159,6 @@ namespace PROYECTO_WEB_CBD
         protected global::System.Web.UI.WebControls.HyperLink HyperLink29;
 
         /// <summary>
-        /// Control HyperLink30.
-        /// </summary>
-        /// <remarks>
-        /// Campo generado automáticamente.
-        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.HyperLink HyperLink30;
-
-        /// <summary>
-        /// Control HyperLink31.
-        /// </summary>
-        /// <remarks>
-        /// Campo generado automáticamente.
-        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.HyperLink HyperLink31;
-
-        /// <summary>
         /// Control HyperLink32.
         /// </summary>
         /// <remarks>
@@ -204,6 +186,42 @@ namespace PROYECTO_WEB_CBD
         protected global::System.Web.UI.WebControls.HyperLink HyperLink34;
 
         /// <summary>
+        /// Control HyperLink26.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.HyperLink HyperLink26;
+
+        /// <summary>
+        /// Control HyperLink38.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.HyperLink HyperLink38;
+
+        /// <summary>
+        /// Control HyperLink39.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.HyperLink HyperLink39;
+
+        /// <summary>
+        /// Control HyperLink31.
+        /// </summary>
+        /// <remarks>
+        /// Campo generado automáticamente.
+        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.HyperLink HyperLink31;
+
+        /// <summary>
         /// Control HyperLink35.
         /// </summary>
         /// <remarks>
@@ -229,24 +247,6 @@ namespace PROYECTO_WEB_CBD
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
         protected global::System.Web.UI.WebControls.HyperLink HyperLink37;
-
-        /// <summary>
-        /// Control HyperLink38.
-        /// </summary>
-        /// <remarks>
-        /// Campo generado automáticamente.
-        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.HyperLink HyperLink38;
-
-        /// <summary>
-        /// Control HyperLink39.
-        /// </summary>
-        /// <remarks>
-        /// Campo generado automáticamente.
-        /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.HyperLink HyperLink39;
 
         /// <summary>
         /// Control HyperLink2.

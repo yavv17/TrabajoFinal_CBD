@@ -13,7 +13,7 @@
             <br />
             Clientes que han comprado mas de una vez <br />
             <br />
-            SELECT id_cliente, COUNT(*) AS compras FROM Venta GROUP BY id_cliente HAVING COUNT(*) &gt; 1; <br />
+            <pre class="sql-box">SELECT id_cliente, COUNT(*) AS compras FROM Venta GROUP BY id_cliente HAVING COUNT(*) &gt; 1;</pre>
     <form id="form2" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewSencilla22">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
