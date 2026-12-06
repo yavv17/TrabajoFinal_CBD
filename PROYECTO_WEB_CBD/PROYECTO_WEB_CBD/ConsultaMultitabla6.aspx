@@ -13,7 +13,7 @@
     <br />
     Clientes con sus ciudad y estado <br />
     <br />
-    SELECT c.nom_cliente, ci.nom_ciudad , es,nom:_estado<br />
+    <pre class="sql-box">SELECT c.nom_cliente, ci.nom_ciudad , es,nom:_estado</pre>
     FROM Cliente c<br />
     INNER JOIN Ciudad ci ON c.id_Ciudad = ci.id_ciudad<br />
     INNER JOIN Estado es ON ci.id_estado = es.id_estado;<br />

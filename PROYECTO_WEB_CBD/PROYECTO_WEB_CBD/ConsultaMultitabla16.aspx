@@ -13,7 +13,7 @@
     <br />
     Vendedores que han vendido mas de $50,000<br />
     <br />
-    SELECT ve.nom_vendedor, SUM(d.cantidad * p.precio_unitario) AS total_vendido FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto INNER JOIN Venta v ON d.id_venta = v.id_venta INNER JOIN Vendedor ve ON v.id_vendedor = ve.id_vendedor GROUP BY ve.nom_vendedor HAVING SUM(d.cantidad * p.precio_unitario) &gt; 50000 ORDER BY total_vendido DESC; <br />
+    <pre class="sql-box">SELECT ve.nom_vendedor, SUM(d.cantidad * p.precio_unitario) AS total_vendido FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto INNER JOIN Venta v ON d.id_venta = v.id_venta INNER JOIN Vendedor ve ON v.id_vendedor = ve.id_vendedor GROUP BY ve.nom_vendedor HAVING SUM(d.cantidad * p.precio_unitario) &gt; 50000 ORDER BY total_vendido DESC;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosGridViewMultitabla16">
             <AlternatingRowStyle BackColor="#CCCCCC" />

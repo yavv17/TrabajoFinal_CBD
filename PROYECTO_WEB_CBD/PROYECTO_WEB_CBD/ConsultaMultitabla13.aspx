@@ -13,7 +13,7 @@
     <br />
     Detalle de la venta 1001<br />
     <br />
-    SELECT d.id_venta, p.nom_producto, d.cantidad, p.precio_unitario, d.cantidad * p.precio_unitario AS importe FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto WHERE d.id_venta = 1001;<br />
+    <pre class="sql-box">SELECT d.id_venta, p.nom_producto, d.cantidad, p.precio_unitario, d.cantidad * p.precio_unitario AS importe FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto WHERE d.id_venta = 1001;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewMultitabla13">
             <AlternatingRowStyle BackColor="#CCCCCC" />

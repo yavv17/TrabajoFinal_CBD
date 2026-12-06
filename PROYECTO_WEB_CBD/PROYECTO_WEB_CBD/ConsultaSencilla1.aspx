@@ -15,7 +15,7 @@
             <br />
             Mostrar todos los productos.<br />
             <br />
-            SELECT * FROM PRODUCTO<br />
+            <pre class="sql-box">SELECT * FROM PRODUCTO</pre>
             <br />
             <asp:GridView ID="GridView1" runat="server" AutoGenerateColumns="False" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" DataKeyNames="id_producto" DataSourceID="OrigenDatosGridViewConsultaSencilla1" ForeColor="Black" GridLines="Vertical">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

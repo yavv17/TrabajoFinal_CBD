@@ -15,7 +15,7 @@
             <br />
             Productos con el nombre de su categoria <br />
             <br />
-            SELECT p.nom_producto, c.nom_categoria<br />
+            <pre class="sql-box">SELECT p.nom_producto, c.nom_categoria</pre>
             FROM producto p<br />
             INNER JOIN categoria c ON p.id_categoria =&nbsp; c.id_categoria;<br />
             <br />

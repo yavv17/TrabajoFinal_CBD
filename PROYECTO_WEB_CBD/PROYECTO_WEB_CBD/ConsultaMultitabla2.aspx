@@ -14,7 +14,7 @@
     Productos con su proveedor y pais
     <br />
     <br />
-    SELECT p.nom_producto, c.nom_proveedor,pa.nom_pais<br />
+    <pre class="sql-box">SELECT p.nom_producto, c.nom_proveedor,pa.nom_pais</pre>
     FROM producto p<br />
     INNER JOIN Proveedor pr ON p.id_proveedor =&nbsp; c.id_proveedor<br />
     INNER JOIN Pais pa ON pr.id_pais = pa.id-pais;<br />

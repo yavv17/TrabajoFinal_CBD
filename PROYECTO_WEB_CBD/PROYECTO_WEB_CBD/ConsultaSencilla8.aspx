@@ -10,13 +10,12 @@
 <body>
             Consulta Sencilla 8<br />
             <br />
-            {Los 3 porductos mas caros}<br />
+            Los 3 porductos mas caros.<br />
             <br />
-            {SELECT TOP 3 nom_producto, precio_unitario<p>
+            <pre class="sql-box">SELECT TOP 3 nom_producto, precio_unitario<p>
                 FROM Producto</p>
             <p>
-                ORDER BY precio_unitario DESC;</p>
-            }<br />
+                ORDER BY precio_unitario DESC;</p></pre><br />
             <br />
     <form id="form1" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosConsultaSencilla8">

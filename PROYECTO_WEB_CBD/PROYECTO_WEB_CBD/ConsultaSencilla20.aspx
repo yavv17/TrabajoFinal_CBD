@@ -13,7 +13,7 @@
             <br />
             Ventas fuera del primer semestre (NOT BETWEEN)<br />
             <br />
-            {Consulta}<br />
+            Consulta.<br />
     <form id="form2" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_venta" DataSourceID="OrigenDatosGridViewSencilla20">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

@@ -12,11 +12,11 @@
         <div>
         &nbsp;Consulta Sencilla 12<br />
             <br />
-            {Clientes Distintos que han comprado}<br />
+            Clientes Distintos que han comprado.<br />
             <br />
-            {SELECT DISTINCT id_cliente<br />
-            FROM venta<br />
-            ORDER BY id_cliente}<br />
+            <pre class="sql-box">SELECT DISTINCT id_cliente
+            FROM venta
+            ORDER BY id_cliente</pre><br />
             <br />
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosConsultaSencilla12">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

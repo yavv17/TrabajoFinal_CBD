@@ -13,7 +13,7 @@
             <br />
             Total de licencias vendidas<br />
             <br />
-            {Consulta}<br />
+            Consulta.<br />
     <form id="form2" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewSencilla23">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

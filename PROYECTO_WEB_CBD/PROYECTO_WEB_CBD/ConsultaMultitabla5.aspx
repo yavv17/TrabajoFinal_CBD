@@ -13,7 +13,7 @@
     <br />
     Clientes con su empresa y giro<br />
     <br />
-    SELECT c.nom_cliente, ci.nom_ciudad, es.nom_estado<br />
+    <pre class="sql-box">SELECT c.nom_cliente, ci.nom_ciudad, es.nom_estado</pre>
     FROM Cliente c
     <br />
     INNER JOIN Empresa e ON c.id_empresa = e.id_empresa<br />

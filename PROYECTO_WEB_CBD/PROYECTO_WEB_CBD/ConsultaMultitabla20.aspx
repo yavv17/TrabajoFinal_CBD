@@ -13,7 +13,7 @@
     <br />
     Precio minimo, precio maximo y promedio por proveedor<br />
     <br />
-    SELECT pr.nom_proveedor, COUNT(*) AS productos, MIN(p.precio_unitario) AS mas_barato, MAX(p.precio_unitario) AS mas_caro, AVG(p.precio_unitario) AS promedio FROM Producto p INNER JOIN Proveedor pr ON p.id_proveedor = pr.id_proveedor GROUP BY pr.nom_proveedor; <br />
+    <pre class="sql-box">SELECT pr.nom_proveedor, COUNT(*) AS productos, MIN(p.precio_unitario) AS mas_barato, MAX(p.precio_unitario) AS mas_caro, AVG(p.precio_unitario) AS promedio FROM Producto p INNER JOIN Proveedor pr ON p.id_proveedor = pr.id_proveedor GROUP BY pr.nom_proveedor;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewMultitabla20">
             <AlternatingRowStyle BackColor="#CCCCCC" />

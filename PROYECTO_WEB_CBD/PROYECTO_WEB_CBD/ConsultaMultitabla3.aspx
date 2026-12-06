@@ -13,7 +13,7 @@
     <br />
     Productos de la categoria Ciberseguridad <br />
     <br />
-    SELECT p.nom_producto, p.precio_unitario<br />
+    <pre class="sql-box">SELECT p.nom_producto, p.precio_unitario</pre>
     FROM Producto p <br />
     INNER JOIN categoria c ON p.id_categoria = c.id_categoria
     <br />

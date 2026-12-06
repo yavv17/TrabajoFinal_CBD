@@ -13,7 +13,7 @@
     <br />
     Directorio de clientes y vendedores (UNION)<br />
     <br />
-    SELECT nom_cliente AS nombre, &#39;Cliente&#39; AS tipo FROM Cliente UNION SELECT nom_vendedor, &#39;Vendedor&#39; FROM Vendedor ORDER BY nombre; <br />
+    <pre class="sql-box">SELECT nom_cliente AS nombre, &#39;Cliente&#39; AS tipo FROM Cliente UNION SELECT nom_vendedor, &#39;Vendedor&#39; FROM Vendedor ORDER BY nombre;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewMultitabla23" style="margin-right: 0px">
             <AlternatingRowStyle BackColor="#CCCCCC" />

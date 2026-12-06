@@ -13,7 +13,7 @@
     <br />
     Ingresos por categoria<br />
     <br />
-    SELECT c.nom_categoria, SUM(d.cantidad * p.precio_unitario) AS ingresos FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto INNER JOIN Categoria c ON p.id_categoria = c.id_categoria GROUP BY c.nom_categoria ORDER BY ingresos DESC; <br />
+    <pre class="sql-box">SELECT c.nom_categoria, SUM(d.cantidad * p.precio_unitario) AS ingresos FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto INNER JOIN Categoria c ON p.id_categoria = c.id_categoria GROUP BY c.nom_categoria ORDER BY ingresos DESC;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosGridViewMultitabla18">
             <AlternatingRowStyle BackColor="#CCCCCC" />

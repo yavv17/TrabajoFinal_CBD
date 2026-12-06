@@ -13,7 +13,7 @@
             <br />
             Productos que se han vendido mas de 2 veces<br />
             <br />
-            SELECT id_producto, COUNT(*) AS veces_vendido FROM DetalleVenta GROUP BY id_producto HAVING COUNT(*) &gt; 2; ss<br />
+            <pre class="sql-box">SELECT id_producto, COUNT(*) AS veces_vendido FROM DetalleVenta GROUP BY id_producto HAVING COUNT(*) &gt; 2; ss</pre>
     <form id="form2" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewSencilla">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
