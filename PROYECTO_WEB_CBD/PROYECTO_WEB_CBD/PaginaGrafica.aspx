@@ -8,7 +8,22 @@
 <head runat="server">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <link href="estilos.css" rel="stylesheet" />
-    <title>Gráfica de Ventas - TechIA</title>
+    <title></title>
+    <style>
+        .sql-box {
+            text-align: left;
+            max-width: 780px;
+            margin: 15px auto;
+            padding: 14px 18px;
+            background-color: #f4f6f8;
+            border-left: 4px solid #2c5282;
+            border-radius: 4px;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 13px;
+            white-space: pre-wrap;
+            overflow-x: auto;
+        }
+    </style>
 </head>
 <body>
     <form id="form1" runat="server">
@@ -28,11 +43,10 @@
                     </asp:ChartArea>
                 </ChartAreas>
             </asp:Chart>
-        </div>
 
-        <asp:SqlDataSource ID="OrigenDatosChart1" runat="server"
-            ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>"
-            SelectCommand="SELECT 
+            <asp:SqlDataSource ID="OrigenDatosChart1" runat="server"
+                ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>"
+                SelectCommand="SELECT 
     mp.nom_metodo AS MetodoPago,
     SUM(d.cantidad * p.precio_unitario) AS TotalVentas
 FROM DetalleVenta d
@@ -41,21 +55,65 @@ INNER JOIN Venta v ON d.id_venta = v.id_venta
 INNER JOIN MetodoPago mp ON v.id_metodo = mp.id_metodo
 GROUP BY mp.nom_metodo
 ORDER BY TotalVentas DESC;">
-        </asp:SqlDataSource>
-        Consulta Grafica
-        <br />
-        <br />
-        Agrupa todos los métodos de pago y calcula el total de ventas generado por cada uno, ordenándolos de mayor a menor.</body></html><br />
-    <br />
-    SELECT mp.nom_metodo AS MetodoPago, SUM(d.cantidad * p.precio_unitario) AS TotalVentas
-    <br />
-    FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto
-    <br />
-    INNER JOIN Venta v ON d.id_venta = v.id_venta
-    <br />
-    INNER JOIN MetodoPago mp ON v.id_metodo = mp.id_metodo
-    <br />
-    GROUP BY mp.nom_metodo ORDER BY TotalVentas DESC;<br />
-    <br />
+            </asp:SqlDataSource>
+
+            Consulta Grafica
+            <br />
+            <br />
+            Agrupa todos los métodos de pago y calcula el total de ventas generado por cada uno, ordenándolos de mayor a menor.
+
+            <pre class="sql-box">SELECT mp.nom_metodo AS MetodoPago, SUM(d.cantidad * p.precio_unitario) AS TotalVentas
+FROM DetalleVenta d
+INNER JOIN Producto p ON d.id_producto = p.id_producto
+INNER JOIN Venta v ON d.id_venta = v.id_venta
+INNER JOIN MetodoPago mp ON v.id_metodo = mp.id_metodo
+GROUP BY mp.nom_metodo
+ORDER BY TotalVentas DESC;</pre>
+
+            <h2>Ingresos por País del Proveedor</h2>
+            <asp:Chart ID="Chart2" runat="server" DataSourceID="OrigenDatosChart2" Width="680px" Height="489px">
+                <Series>
+                    <asp:Series ChartType="Doughnut" Name="Series1"
+                        XValueMember="PaisProveedor"
+                        YValueMembers="TotalVentas"
+                        IsValueShownAsLabel="true"
+                        Label="#VALX (#PERCENT{P1})">
+                    </asp:Series>
+                </Series>
+                <ChartAreas>
+                    <asp:ChartArea Name="ChartArea1">
+                    </asp:ChartArea>
+                </ChartAreas>
+            </asp:Chart>
+
+            <asp:SqlDataSource ID="OrigenDatosChart2" runat="server"
+                ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>"
+                SelectCommand="SELECT 
+    pa.nom_pais AS PaisProveedor,
+    SUM(d.cantidad * p.precio_unitario) AS TotalVentas
+FROM DetalleVenta d
+INNER JOIN Producto p ON d.id_producto = p.id_producto
+INNER JOIN Proveedor pr ON p.id_proveedor = pr.id_proveedor
+INNER JOIN Pais pa ON pr.id_pais = pa.id_pais
+GROUP BY pa.nom_pais
+ORDER BY TotalVentas DESC;">
+            </asp:SqlDataSource>
+
+            Consulta Grafica
+            <br />
+            Agrupa los ingresos totales por pais del Proveedor
+
+            <pre class="sql-box">SELECT pa.nom_pais AS PaisProveedor, SUM(d.cantidad * p.precio_unitario) AS TotalVentas
+FROM DetalleVenta d
+INNER JOIN Producto p ON d.id_producto = p.id_producto
+INNER JOIN Proveedor pr ON p.id_proveedor = pr.id_proveedor
+INNER JOIN Pais pa ON pr.id_pais = pa.id_pais
+GROUP BY pa.nom_pais
+ORDER BY TotalVentas DESC;</pre>
+
+            <br />
             <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/PaginaPrincipal.aspx">Regresar inicio</asp:HyperLink>
+        </div>
     </form>
+</body>
+</html>
