@@ -6,30 +6,19 @@
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gráficas de Ventas</title>
     <link href="estilos.css" rel="stylesheet" />
-    <title></title>
-    <style>
-        .sql-box {
-            text-align: left;
-            max-width: 780px;
-            margin: 15px auto;
-            padding: 14px 18px;
-            background-color: #f4f6f8;
-            border-left: 4px solid #2c5282;
-            border-radius: 4px;
-            font-family: Consolas, "Courier New", monospace;
-            font-size: 13px;
-            white-space: pre-wrap;
-            overflow-x: auto;
-        }
-    </style>
 </head>
 <body>
     <form id="form1" runat="server">
-        <div style="text-align: center; margin-top: 20px;">
+        <div class="contenido-grafica">
+
             <h2>Ingresos por Método de Pago</h2>
-            <asp:Chart ID="Chart1" runat="server" DataSourceID="OrigenDatosChart1" Width="680px" Height="489px" OnLoad="Chart1_Load">
+
+            <asp:Chart ID="Chart1" runat="server" DataSourceID="OrigenDatosChart1"
+                Width="680px" Height="489px" OnLoad="Chart1_Load">
                 <Series>
                     <asp:Series ChartType="Pie" Name="Series1"
                         XValueMember="MetodoPago"
@@ -46,7 +35,7 @@
 
             <asp:SqlDataSource ID="OrigenDatosChart1" runat="server"
                 ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>"
-                SelectCommand="SELECT 
+                SelectCommand="SELECT
     mp.nom_metodo AS MetodoPago,
     SUM(d.cantidad * p.precio_unitario) AS TotalVentas
 FROM DetalleVenta d
@@ -57,10 +46,9 @@ GROUP BY mp.nom_metodo
 ORDER BY TotalVentas DESC;">
             </asp:SqlDataSource>
 
-            Consulta Grafica
-            <br />
-            <br />
-            Agrupa todos los métodos de pago y calcula el total de ventas generado por cada uno, ordenándolos de mayor a menor.
+            <p class="descripcion-grafica">
+                Agrupa todos los métodos de pago y calcula el total de ventas generado por cada uno, ordenándolos de mayor a menor.
+            </p>
 
             <pre class="sql-box">SELECT mp.nom_metodo AS MetodoPago, SUM(d.cantidad * p.precio_unitario) AS TotalVentas
 FROM DetalleVenta d
@@ -71,7 +59,9 @@ GROUP BY mp.nom_metodo
 ORDER BY TotalVentas DESC;</pre>
 
             <h2>Ingresos por País del Proveedor</h2>
-            <asp:Chart ID="Chart2" runat="server" DataSourceID="OrigenDatosChart2" Width="680px" Height="489px">
+
+            <asp:Chart ID="Chart2" runat="server" DataSourceID="OrigenDatosChart2"
+                Width="680px" Height="489px" OnLoad="Chart2_Load">
                 <Series>
                     <asp:Series ChartType="Doughnut" Name="Series1"
                         XValueMember="PaisProveedor"
@@ -88,7 +78,7 @@ ORDER BY TotalVentas DESC;</pre>
 
             <asp:SqlDataSource ID="OrigenDatosChart2" runat="server"
                 ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>"
-                SelectCommand="SELECT 
+                SelectCommand="SELECT
     pa.nom_pais AS PaisProveedor,
     SUM(d.cantidad * p.precio_unitario) AS TotalVentas
 FROM DetalleVenta d
@@ -99,9 +89,9 @@ GROUP BY pa.nom_pais
 ORDER BY TotalVentas DESC;">
             </asp:SqlDataSource>
 
-            Consulta Grafica
-            <br />
-            Agrupa los ingresos totales por pais del Proveedor
+            <p class="descripcion-grafica">
+                Agrupa los ingresos totales por país del proveedor.
+            </p>
 
             <pre class="sql-box">SELECT pa.nom_pais AS PaisProveedor, SUM(d.cantidad * p.precio_unitario) AS TotalVentas
 FROM DetalleVenta d
@@ -111,8 +101,10 @@ INNER JOIN Pais pa ON pr.id_pais = pa.id_pais
 GROUP BY pa.nom_pais
 ORDER BY TotalVentas DESC;</pre>
 
-            <br />
-            <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/PaginaPrincipal.aspx">Regresar inicio</asp:HyperLink>
+            <div class="pie">
+                <asp:HyperLink ID="HyperLink1" runat="server" CssClass="regresar" NavigateUrl="~/PaginaPrincipal.aspx">← Regresar inicio</asp:HyperLink>
+            </div>
+
         </div>
     </form>
 </body>
