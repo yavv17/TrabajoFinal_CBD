@@ -13,7 +13,7 @@
             <br />
             Clientes que no viven en una ciudad con sucursal<br />
             &nbsp;<br />
-            SELECT nom_cliente, id_ciudad FROM Cliente WHERE id_ciudad NOT IN (1, 2, 3); <br />
+            <pre class="sql-box">SELECT nom_cliente, id_ciudad FROM Cliente WHERE id_ciudad NOT IN (1, 2, 3);</pre>
     <form id="form2" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewSencilla17">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

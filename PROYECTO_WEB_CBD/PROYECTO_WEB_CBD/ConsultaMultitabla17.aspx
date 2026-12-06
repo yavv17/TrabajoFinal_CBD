@@ -13,7 +13,7 @@
     <br />
     Licencias vndidad de cada producto, incluyendo los no vendidos (RIGHT JOIN)<br />
     <br />
-    SELECT p.nom_producto, SUM(d.cantidad) AS licencias FROM DetalleVenta d RIGHT JOIN Producto p ON d.id_producto = p.id_producto GROUP BY p.nom_producto ORDER BY licencias DESC; <br />
+    <pre class="sql-box">SELECT p.nom_producto, SUM(d.cantidad) AS licencias FROM DetalleVenta d RIGHT JOIN Producto p ON d.id_producto = p.id_producto GROUP BY p.nom_producto ORDER BY licencias DESC;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosGridViewMultitabla17">
             <AlternatingRowStyle BackColor="#CCCCCC" />

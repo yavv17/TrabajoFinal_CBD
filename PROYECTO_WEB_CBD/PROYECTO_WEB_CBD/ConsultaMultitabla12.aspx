@@ -13,7 +13,7 @@
     <br />
     Clientes que han comprado productos de ciberseguridad (subconsulta)<br />
     <br />
-    SELECT c.nom_cliente, e.nom_empresa FROM Cliente c INNER JOIN Empresa e ON c.id_empresa = e.id_empresa WHERE c.id_cliente IN (SELECT v.id_cliente FROM Venta v INNER JOIN DetalleVenta d ON v.id_venta = d.id_venta INNER JOIN Producto p ON d.id_producto = p.id_producto WHERE p.id_categoria = 7); <br />
+    <pre class="sql-box">SELECT c.nom_cliente, e.nom_empresa FROM Cliente c INNER JOIN Empresa e ON c.id_empresa = e.id_empresa WHERE c.id_cliente IN (SELECT v.id_cliente FROM Venta v INNER JOIN DetalleVenta d ON v.id_venta = d.id_venta INNER JOIN Producto p ON d.id_producto = p.id_producto WHERE p.id_categoria = 7);</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosgridViewMultitabla12">
             <AlternatingRowStyle BackColor="#CCCCCC" />

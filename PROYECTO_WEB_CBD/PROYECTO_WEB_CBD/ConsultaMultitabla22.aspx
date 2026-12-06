@@ -13,7 +13,7 @@
     <br />
     Combinaciones de plan con pago con tarjeta (CROSS JOIN)<br />
     <br />
-    SELECT pl.nom_plan, m.nom_metodo FROM PlanSuscripcion pl CROSS JOIN MetodoPago m WHERE m.nom_metodo LIKE &#39;Tarjeta%&#39;; <br />
+    <pre class="sql-box">SELECT pl.nom_plan, m.nom_metodo FROM PlanSuscripcion pl CROSS JOIN MetodoPago m WHERE m.nom_metodo LIKE &#39;Tarjeta%&#39;;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewMultitabla22">
             <AlternatingRowStyle BackColor="#CCCCCC" />

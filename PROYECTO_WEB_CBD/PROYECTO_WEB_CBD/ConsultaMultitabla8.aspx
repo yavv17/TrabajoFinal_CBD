@@ -15,7 +15,7 @@
             <br />
             Clientes que trabajan en la misma empresa (self join)<br />
             <br />
-            SELECT c1.nom_cliente AS cliente_1, c2.nom_cliente AS cliente_2, e.nom_empresa FROM Cliente c1 INNER JOIN Cliente c2 ON c1.id_empresa = c2.id_empresa AND c1.id_cliente &lt; c2.id_cliente INNER JOIN Empresa e ON c1.id_empresa = e.id_empresa;<br />
+            <pre class="sql-box">SELECT c1.nom_cliente AS cliente_1, c2.nom_cliente AS cliente_2, e.nom_empresa FROM Cliente c1 INNER JOIN Cliente c2 ON c1.id_empresa = c2.id_empresa AND c1.id_cliente &lt; c2.id_cliente INNER JOIN Empresa e ON c1.id_empresa = e.id_empresa;</pre>
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosGridViewMultitabla8">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
                 <Columns>

@@ -13,7 +13,7 @@
     <br />
     Los mejores 3 clientes del primer semestre <br />
     <br />
-    SELECT TOP 3 c.nom_cliente, SUM(d.cantidad * p.precio_unitario) AS total_comprado FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto INNER JOIN Venta v ON d.id_venta = v.id_venta INNER JOIN Cliente c ON v.id_cliente = c.id_cliente WHERE v.fecha_venta BETWEEN &#39;2026-01-01&#39; AND &#39;2026-06-30&#39; GROUP BY c.nom_cliente ORDER BY total_comprado DESC; <br />
+    <pre class="sql-box">SELECT TOP 3 c.nom_cliente, SUM(d.cantidad * p.precio_unitario) AS total_comprado FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto INNER JOIN Venta v ON d.id_venta = v.id_venta INNER JOIN Cliente c ON v.id_cliente = c.id_cliente WHERE v.fecha_venta BETWEEN &#39;2026-01-01&#39; AND &#39;2026-06-30&#39; GROUP BY c.nom_cliente ORDER BY total_comprado DESC;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosGridViewMultitabla15">
             <AlternatingRowStyle BackColor="#CCCCCC" />

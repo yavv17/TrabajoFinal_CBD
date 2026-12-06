@@ -13,7 +13,7 @@
     <br />
     Total de cada venta <br />
     <br />
-    SELECT d.id_venta, SUM(d.cantidad * p.precio_unitario) AS total_venta FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto GROUP BY d.id_venta ORDER BY d.id_venta; <br />
+    <pre class="sql-box">SELECT d.id_venta, SUM(d.cantidad * p.precio_unitario) AS total_venta FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto GROUP BY d.id_venta ORDER BY d.id_venta;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosgridViewMultitabla14">
             <AlternatingRowStyle BackColor="#CCCCCC" />

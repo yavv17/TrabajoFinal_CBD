@@ -12,10 +12,10 @@
         <div>
             Consulta Sencilla 3<br />
             <br />
-            {Precios ordenados de mayor y menos}<br />
+            Precios ordenados de mayor y menos.<br />
             <br />
-            {SELECT nom_producto, precio_unitario FROM Producto<br />
-            ORDER BY precio_unitario DESC}<br />
+            <pre class="sql-box">SELECT nom_producto, precio_unitario FROM Producto
+            ORDER BY precio_unitario DESC</pre><br />
             <br />
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosConsultaSencilla3">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

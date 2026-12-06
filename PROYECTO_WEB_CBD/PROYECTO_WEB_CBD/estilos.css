@@ -528,3 +528,71 @@ tr:hover td {
         transform: translateX(0) rotate(45deg);
     }
 }
+
+/* =====================================================
+   PÁGINA DE GRÁFICAS
+   ===================================================== */
+.contenido-grafica {
+    margin-top: var(--s3);
+    text-align: center;
+}
+
+    .contenido-grafica h2 {
+        margin-top: var(--s5);
+        padding-bottom: var(--s1);
+        border-bottom: var(--linea);
+    }
+
+.descripcion-grafica {
+    max-width: 680px;
+    margin: var(--s2) auto;
+    color: var(--gris-suave);
+    font-size: 0.9375rem;
+}
+
+.sql-box {
+    max-width: 680px;
+    margin: var(--s2) auto var(--s4);
+    padding: var(--s2) var(--s3);
+    border: var(--linea);
+    border-left: 4px solid var(--morado-600);
+    border-radius: var(--radio-s);
+    background: var(--morado-50);
+    color: var(--morado-900);
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.8125rem;
+    line-height: 1.6;
+    text-align: left;
+    white-space: pre-wrap;
+    overflow-x: auto;
+}
+
+/* =====================================================
+   PÁGINA PRINCIPAL
+   ===================================================== */
+html:has(body.inicio) {
+    background: var(--morado-50);
+}
+
+body.inicio {
+    max-width: 1184px;
+    margin: var(--s5) auto;
+    padding: 0 var(--s3) var(--s6);
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+}
+
+.tarjeta-texto {
+    flex: 1;
+    margin: 0 0 var(--s3);
+    color: var(--gris-suave);
+    font-size: 0.9375rem;
+}
+
+@media (max-width: 600px) {
+    body.inicio {
+        margin: var(--s2) auto;
+        padding: 0 var(--s1) var(--s4);
+    }
+}

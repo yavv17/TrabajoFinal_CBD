@@ -10,11 +10,11 @@
 <body>
             Consulta Sencilla 11<br />
             <br />
-            {Cuantos productos hay por categoria}<br />
+            Cuantos productos hay por categoria.<br />
             <br />
-            {SELECT id_categoria, COUNT(*) AS total_productos<p>
+            <pre class="sql-box">SELECT id_categoria, COUNT(*) AS total_productos<p>
                 FROM Productos</p>
-            GROUP BY id_categoria}<br />
+            GROUP BY id_categoria</pre><br />
             <br />
     <form id="form1" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosConsultaSencilla11">

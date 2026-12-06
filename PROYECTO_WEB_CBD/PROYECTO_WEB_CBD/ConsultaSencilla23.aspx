@@ -4,17 +4,23 @@
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-    <title></title>
-<link href="estilos.css" rel="stylesheet" /> 
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consulta Sencilla 23</title>
+    <link href="estilos.css" rel="stylesheet" />
 </head>
 <body>
-    Consulta Sencilla 23<br />
-            <br />
-            Total de licencias vendidas<br />
-            <br />
-            {Consulta}<br />
     <form id="form2" runat="server">
+        <div>
+            Consulta Sencilla 23
+            <br />
+            <br />
+            Total de licencias vendidas.
+            <br />
+            <br />
+            <pre class="sql-box">SELECT SUM(cantidad) AS licencias_vendidas
+FROM DetalleVenta;</pre>
+            <br />
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosGridViewSencilla23">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
                 <Columns>
@@ -30,14 +36,13 @@
                 <SortedDescendingHeaderStyle BackColor="#383838" />
             </asp:GridView>
             <asp:SqlDataSource ID="OrigenDatosGridViewSencilla23" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT SUM(cantidad) AS licencias_vendidas
-FROM DetalleVenta;
-"></asp:SqlDataSource>
+FROM DetalleVenta;"></asp:SqlDataSource>
             <br />
             <br />
             <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/PaginaPrincipal.aspx">Regresar inicio</asp:HyperLink>
             <br />
             <asp:HyperLink ID="HyperLink2" runat="server" NavigateUrl="~/PaginaConsultasSencillas.aspx">Regresar consultas sencillas</asp:HyperLink>
+        </div>
     </form>
-   
 </body>
 </html>

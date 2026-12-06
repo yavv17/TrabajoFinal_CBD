@@ -13,7 +13,7 @@
     <br />
     Venteas con cliente y nombre del vendedor <br />
             <br />
-            SELECT v.id_venta, v.fecha_venta, c.nom_cliente, ve.nom_vendedor FROM Venta v INNER JOIN Cliente c ON v.id_cliente = c.id_cliente INNER JOIN Vendedor ve ON v.id_vendedor = ve.id_vendedor; <br />
+            <pre class="sql-box">SELECT v.id_venta, v.fecha_venta, c.nom_cliente, ve.nom_vendedor FROM Venta v INNER JOIN Cliente c ON v.id_cliente = c.id_cliente INNER JOIN Vendedor ve ON v.id_vendedor = ve.id_vendedor;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_venta" DataSourceID="OriginalDatosGridViewMultitabla11">
             <AlternatingRowStyle BackColor="#CCCCCC" />

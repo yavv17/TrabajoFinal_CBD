@@ -13,7 +13,7 @@
     <br />
     Vendedores con su departamento y sucursal <br />
     <br />
-    SELECT v.nom_vendedor, d.nom_departamento, s.nom_sucursal FROM Vendedor v INNER JOIN Departamento d ON v.id_departamento = d.id_departamento INNER JOIN Sucursal s ON v.id_sucursal = s.id_sucursal; <br />
+    <pre class="sql-box">SELECT v.nom_vendedor, d.nom_departamento, s.nom_sucursal FROM Vendedor v INNER JOIN Departamento d ON v.id_departamento = d.id_departamento INNER JOIN Sucursal s ON v.id_sucursal = s.id_sucursal;</pre>
     <form id="form1" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginalDatosGridViewMultitabla9">
             <AlternatingRowStyle BackColor="#CCCCCC" />

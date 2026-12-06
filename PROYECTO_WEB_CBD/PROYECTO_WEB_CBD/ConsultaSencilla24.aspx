@@ -13,7 +13,7 @@
             <br />
             Renglones con mas de 1 licencia que no son de Almacenamiento Cloud<br />
             <br />
-            SELECT id_detalle, id_venta, id_producto, cantidad FROM DetalleVenta WHERE cantidad &gt; 1 AND id_producto &lt; &gt; 9; <br />
+            <pre class="sql-box">SELECT id_detalle, id_venta, id_producto, cantidad FROM DetalleVenta WHERE cantidad &gt; 1 AND id_producto &lt; &gt; 9;</pre>
     <form id="form2" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_detalle" DataSourceID="OrigenDatosGridViewSencilla24">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

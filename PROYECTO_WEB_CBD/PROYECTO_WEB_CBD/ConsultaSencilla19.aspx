@@ -13,7 +13,7 @@
             <br />
             Ventas pagadas con transferencia o Paypal<br />
             <br />
-            SELECT id_venta, fecha_venta, id_metodo FROM Venta WHERE id_metodo IN (1, 4); <br />
+            <pre class="sql-box">SELECT id_venta, fecha_venta, id_metodo FROM Venta WHERE id_metodo IN (1, 4);</pre>
     <form id="form2" runat="server">
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_venta" DataSourceID="OrigenDatosGridViewSencilla19">
                 <AlternatingRowStyle BackColor="#CCCCCC" />

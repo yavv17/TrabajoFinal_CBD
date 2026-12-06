@@ -4,19 +4,23 @@
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-    <title></title>
-<link href="estilos.css" rel="stylesheet" /> </head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consulta Sencilla 10</title>
+    <link href="estilos.css" rel="stylesheet" />
+</head>
 <body>
-            Consulta Sencilla 10<br />
-            <br />
-            {Precio promedio de los productos}<br />
-            <br />
-            {SELECT AVG(precio_unitario) AS precio_promedio<p>
-                FROM Productos</p>
-            }<br />
-            <br />
     <form id="form1" runat="server">
+        <div>
+            Consulta Sencilla 10
+            <br />
+            <br />
+            Precio promedio de los productos.
+            <br />
+            <br />
+            <pre class="sql-box">SELECT AVG(precio_unitario) AS precio_promedio
+FROM Producto;</pre>
+            <br />
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigenDatosConsultaSencilla10">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
                 <Columns>
@@ -34,11 +38,9 @@
             <asp:SqlDataSource ID="OrigenDatosConsultaSencilla10" runat="server" ConnectionString="<%$ ConnectionStrings:ConexionTechIADB %>" SelectCommand="SELECT AVG(precio_unitario) AS precio_promedio
 FROM Producto;"></asp:SqlDataSource>
             <br />
-            <br />
             <asp:HyperLink ID="HyperLink1" runat="server" NavigateUrl="~/PaginaPrincipal.aspx">Regresar inicio</asp:HyperLink>
             <br />
             <asp:HyperLink ID="HyperLink2" runat="server" NavigateUrl="~/PaginaConsultasSencillas.aspx">Regresar consultas sencillas</asp:HyperLink>
-        <div>
         </div>
     </form>
 </body>

@@ -13,7 +13,7 @@
     <br />
     Productos que compro el cliente Carlos Pérez Gómez<br />
     <br />
-    SELECT v.id_venta, v.fecha_venta, p.nom_producto, d.cantidad FROM Cliente c INNER JOIN Venta v ON c.id_cliente = v.id_cliente INNER JOIN DetalleVenta d ON v.id_venta = d.id_venta INNER JOIN Producto p ON d.id_producto = p.id_producto WHERE c.nom_cliente = &#39;Carlos Pérez Gómez&#39;; <br />
+    <pre class="sql-box">SELECT v.id_venta, v.fecha_venta, p.nom_producto, d.cantidad FROM Cliente c INNER JOIN Venta v ON c.id_cliente = v.id_cliente INNER JOIN DetalleVenta d ON v.id_venta = d.id_venta INNER JOIN Producto p ON d.id_producto = p.id_producto WHERE c.nom_cliente = &#39;Carlos Pérez Gómez&#39;;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataKeyNames="id_venta" DataSourceID="OrigenDatosGridViewMultitabla24">
             <AlternatingRowStyle BackColor="#CCCCCC" />

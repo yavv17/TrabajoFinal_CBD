@@ -13,7 +13,7 @@
     <br />
     Ingresos por sucursal <br />
     <br />
-    SELECT s.nom_sucursal, SUM(d.cantidad * p.precio_unitario) AS ingresos FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto INNER JOIN Venta v ON d.id_venta = v.id_venta INNER JOIN Vendedor ve ON v.id_vendedor = ve.id_vendedor INNER JOIN Sucursal s ON ve.id_sucursal = s.id_sucursal GROUP BY s.nom_sucursal; <br />
+    <pre class="sql-box">SELECT s.nom_sucursal, SUM(d.cantidad * p.precio_unitario) AS ingresos FROM DetalleVenta d INNER JOIN Producto p ON d.id_producto = p.id_producto INNER JOIN Venta v ON d.id_venta = v.id_venta INNER JOIN Vendedor ve ON v.id_vendedor = ve.id_vendedor INNER JOIN Sucursal s ON ve.id_sucursal = s.id_sucursal GROUP BY s.nom_sucursal;</pre>
     <form id="form2" runat="server">
         <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OriginaldatosGridViewMultitabla19">
             <AlternatingRowStyle BackColor="#CCCCCC" />

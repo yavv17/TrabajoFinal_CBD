@@ -14,10 +14,10 @@
         <div>
             Consulta Sencilla 2<br />
             <br />
-            {Nombre, precio y precio con IVA de los productos}<br />
+            Nombre, precio y precio con IVA de los productos.<br />
             <br />
-            {Select nom_producto, precio_unitario * 1.16 AS precio_con_iva<br />
-&nbsp;FROM Producto}<br />
+            <pre class="sql-box">Select nom_producto, precio_unitario * 1.16 AS precio_con_iva
+ FROM Producto</pre><br />
             <br />
             <asp:GridView ID="GridView1" runat="server" BackColor="White" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" CellPadding="3" ForeColor="Black" GridLines="Vertical" AutoGenerateColumns="False" DataSourceID="OrigeDatosConsultaSencilla2">
                 <AlternatingRowStyle BackColor="#CCCCCC" />
