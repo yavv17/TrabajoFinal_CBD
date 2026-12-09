@@ -1,10 +1,4 @@
-﻿/* =====================================================
-   TOKENS
-   Paleta y tipografía originales, más una escala de
-   espaciado en múltiplos de 8 px.
-   ===================================================== */
-:root {
-    /* Paleta (sin cambios) */
+﻿:root {
     --morado-900: #2e1065;
     --morado-700: #5b21b6;
     --morado-600: #7c3aed;
@@ -13,7 +7,6 @@
     --morado-50: #f5f3ff;
     --gris-texto: #3b3555;
     --gris-suave: #6b6486;
-    /* Escala de espaciado: múltiplos de 8 px */
     --s1: 8px;
     --s2: 16px;
     --s3: 24px;
@@ -21,11 +14,9 @@
     --s5: 40px;
     --s6: 48px;
     --s8: 64px;
-    /* Radios con jerarquía: no todo mide lo mismo */
-    --radio-xs: 2px; /* etiquetas */
-    --radio-s: 4px; /* controles: enlaces, campos, botones */
-    --radio-m: 8px; /* contenedores: tarjetas, encabezado */
-    /* Línea fina y movimiento */
+    --radio-xs: 2px; 
+    --radio-s: 4px; 
+    --radio-m: 8px; 
     --linea: 1px solid var(--morado-100);
     --ease: cubic-bezier(0.2, 0, 0, 1);
     --t: 200ms;
@@ -35,16 +26,11 @@
     box-sizing: border-box;
 }
 
-/* =====================================================
-   BASE (páginas normales: hoja blanca centrada)
-   ===================================================== */
 html {
     min-height: 100%;
-    /* Franja superior sólida de 160 px; el resto, tono suave */
     background: linear-gradient( 180deg, var(--morado-900) 0, var(--morado-900) 160px, var(--morado-50) 160px );
 }
 
-    /* La página de procedimientos tiene su propio encabezado */
     html:has(body.procedimientos) {
         background: var(--morado-50);
     }
@@ -62,7 +48,6 @@ body {
     border-radius: var(--radio-m);
 }
 
-    /* Página de procedimientos: sin hoja, ancho de rejilla completo */
     body.procedimientos {
         max-width: 1184px;
         margin: var(--s5) auto;
@@ -72,9 +57,6 @@ body {
         border-radius: 0;
     }
 
-/* =====================================================
-   TIPOGRAFÍA
-   ===================================================== */
 h1, h2, h3 {
     margin: 0 0 var(--s2);
     color: var(--morado-900);
@@ -104,9 +86,6 @@ label {
     font-weight: 600;
 }
 
-/* =====================================================
-   FOCO VISIBLE (teclado)
-   ===================================================== */
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
@@ -116,9 +95,6 @@ textarea:focus-visible {
     outline-offset: 2px;
 }
 
-/* =====================================================
-   ENLACES (estilo general)
-   ===================================================== */
 a {
     display: inline-block;
     margin: var(--s1) var(--s1) var(--s1) 0;
@@ -138,9 +114,6 @@ a {
         color: #ffffff;
     }
 
-/* =====================================================
-   CAMPOS DE FORMULARIO
-   ===================================================== */
 input[type="text"],
 input[type="number"],
 input[type="password"],
@@ -170,9 +143,6 @@ textarea {
         border-color: var(--morado-600);
     }
 
-/* =====================================================
-   BOTONES (planos, sin sombra ni elevación)
-   ===================================================== */
 input[type="submit"],
 input[type="button"],
 button {
@@ -195,9 +165,6 @@ button {
         border-color: var(--morado-900);
     }
 
-/* =====================================================
-   TABLAS (resultados de búsqueda)
-   ===================================================== */
 table {
     width: 100%;
     margin-top: var(--s3);
@@ -227,9 +194,6 @@ tr:hover td {
     background: var(--morado-100);
 }
 
-/* =====================================================
-   MENSAJES
-   ===================================================== */
 .mensaje-ok,
 .mensaje-error {
     padding: 12px var(--s2);
@@ -248,11 +212,7 @@ tr:hover td {
     color: #991b1b;
 }
 
-/* =====================================================
-   PÁGINA DE PROCEDIMIENTOS
-   ===================================================== */
 
-/* --- Encabezado: bloque sólido, alineado a la izquierda --- */
 .encabezado {
     padding: var(--s8) var(--s5) var(--s6);
     border-bottom: 4px solid var(--morado-500);
@@ -276,7 +236,6 @@ tr:hover td {
         line-height: 1.6;
     }
 
-/* --- Leyenda: una línea de texto, no pastillas --- */
 .leyenda {
     display: flex;
     flex-wrap: wrap;
@@ -293,7 +252,6 @@ tr:hover td {
         align-items: center;
     }
 
-/* --- Etiquetas de acción (colores originales) --- */
 .tag {
     display: inline-block;
     margin-right: var(--s1);
@@ -320,15 +278,12 @@ tr:hover td {
     color: #86198f;
 }
 
-/* --- Rejilla: 24 px de separación, columnas iguales --- */
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(296px, 1fr));
     gap: var(--s3);
 }
 
-/* --- Tarjeta: borde fino; en hover se dibuja una línea de acento
-       arriba y el fondo cambia de tono. Sin elevación ni sombra. --- */
 .tarjeta {
     position: relative;
     overflow: hidden;
@@ -363,7 +318,6 @@ tr:hover td {
             transform: scaleX(1);
         }
 
-/* --- Título de tarjeta --- */
 .tarjeta-titulo {
     display: flex;
     align-items: center;
@@ -399,7 +353,6 @@ tr:hover td {
     color: #ffffff;
 }
 
-/* --- Lista de acciones: filas separadas por línea fina --- */
 .acciones {
     display: flex;
     flex-direction: column;
@@ -424,7 +377,6 @@ tr:hover td {
         border-bottom: 0;
     }
 
-    /* Chevron dibujado con bordes: se desplaza en hover/foco */
     .accion::after {
         content: "";
         flex: none;
@@ -455,7 +407,6 @@ tr:hover td {
         outline-offset: -2px;
     }
 
-/* --- Pie y botón Regresar --- */
 .pie {
     margin-top: var(--s6);
     padding-top: var(--s3);
@@ -478,9 +429,6 @@ tr:hover td {
         color: #ffffff;
     }
 
-/* =====================================================
-   RESPONSIVO
-   ===================================================== */
 @media (max-width: 600px) {
     body {
         margin: var(--s2);
@@ -511,11 +459,6 @@ tr:hover td {
     }
 }
 
-/* =====================================================
-   MOVIMIENTO REDUCIDO
-   La línea de acento y el cambio de tono siguen ocurriendo,
-   pero sin animación ni desplazamiento.
-   ===================================================== */
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
         transition-duration: 0.01ms !important;
@@ -529,9 +472,6 @@ tr:hover td {
     }
 }
 
-/* =====================================================
-   PÁGINA DE GRÁFICAS
-   ===================================================== */
 .contenido-grafica {
     margin-top: var(--s3);
     text-align: center;
@@ -567,9 +507,6 @@ tr:hover td {
     overflow-x: auto;
 }
 
-/* =====================================================
-   PÁGINA PRINCIPAL
-   ===================================================== */
 html:has(body.inicio) {
     background: var(--morado-50);
 }
